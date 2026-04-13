@@ -1,0 +1,132 @@
+[
+    {
+        "id": 11,
+        "question": "Which HTML5 element is used to represent user input in a form for a telephone number?",
+        "optionsCode": [],
+        "optionsText": [
+            "<input type='tel'>",
+            "<input type='phone'>",
+            "<input type='number'>",
+            "<input type='telephone'>"
+        ],
+        "answer": "<input type='tel'>",
+        "description": "The <input type='tel'> element is used to accept telephone number inputs."
+    },
+    {
+        "id": 12,
+        "question": "Which HTML5 element is used for rendering a scalable vector graphic?",
+        "optionsCode": [],
+        "optionsText": [
+            "<svg>",
+            "<vector>",
+            "<canvas>",
+            "<graphic>"
+        ],
+        "answer": "<svg>",
+        "description": "The <svg> element is used to define vector-based graphics that can be scaled without losing quality."
+    },
+    {
+        "id": 13,
+        "question": "Which attribute is used to make an input field read-only?",
+        "optionsCode": [],
+        "optionsText": [
+            "readonly",
+            "disabled",
+            "locked",
+            "noedit"
+        ],
+        "answer": "readonly",
+        "description": "The 'readonly' attribute allows viewing but prevents editing of an input field."
+    },
+    {
+        "id": 14,
+        "question": "Which element is used to embed audio content in an HTML5 page?",
+        "optionsCode": [],
+        "optionsText": [
+            "<audio>",
+            "<sound>",
+            "<music>",
+            "<voice>"
+        ],
+        "answer": "<audio>",
+        "description": "The <audio> element is used to embed sound content, with support for various audio formats."
+    },
+    {
+        "id": 15,
+        "question": "Which HTML5 attribute specifies that an element should automatically gain focus when a page loads?",
+        "optionsCode": [],
+        "optionsText": [
+            "autofocus",
+            "focus",
+            "defaultfocus",
+            "initfocus"
+        ],
+        "answer": "autofocus",
+        "description": "The 'autofocus' attribute makes an element gain focus automatically when the page is loaded."
+    },
+    {
+        "id": 16,
+        "question": "Which attribute on the <form> element specifies the URL where the form data should be sent?",
+        "optionsCode": [],
+        "optionsText": [
+            "action",
+            "target",
+            "href",
+            "method"
+        ],
+        "answer": "action",
+        "description": "The 'action' attribute defines the endpoint URL to which form data is submitted."
+    },
+    {
+        "id": 17,
+        "question": "Which HTML5 element is used to represent self-contained content, like a blog post?",
+        "optionsCode": [],
+        "optionsText": [
+            "<article>",
+            "<section>",
+            "<div>",
+            "<aside>"
+        ],
+        "answer": "<article>",
+        "description": "The <article> element is used for independent, self-contained content, such as a blog post or news article."
+    },
+    {
+        "id": 18,
+        "question": "Which HTML attribute is used to specify alternative text for an image?",
+        "optionsCode": [],
+        "optionsText": [
+            "alt",
+            "title",
+            "desc",
+            "text"
+        ],
+        "answer": "alt",
+        "description": "The 'alt' attribute provides alternative text for an image, improving accessibility."
+    },
+    {
+        "id": 19,
+        "question": "What does the HTML5 <canvas> element represent?",
+        "optionsCode": [],
+        "optionsText": [
+            "A drawing area for 2D graphics",
+            "An area for vector graphics",
+            "An area for animations only",
+            "A container for bitmap images"
+        ],
+        "answer": "A drawing area for 2D graphics",
+        "description": "The <canvas> element is a drawing area that can render 2D graphics via JavaScript."
+    },
+    {
+        "id": 20,
+        "question": "Which HTML5 attribute specifies the URL of an embedded video file?",
+        "optionsCode": [],
+        "optionsText": [
+            "src",
+            "url",
+            "link",
+            "video"
+        ],
+        "answer": "src",
+        "description": "The 'src' attribute specifies the URL for a video embedded in the <video> element."
+    }
+]

@@ -1,0 +1,262 @@
+[
+    {
+        "id": 1,
+        "question": "Which HTML tag is used to define an internal style sheet?",
+        "optionsCode": [],
+        "optionsText": [
+            "<style>",
+            "<css>",
+            "<script>",
+            "<stylesheet>"
+        ],
+        "answer": "<style>",
+        "description": "The <style> tag is used to define an internal CSS style sheet within an HTML document."
+    },
+    {
+        "id": 2,
+        "question": "Which HTML element is used to define a footer for a document or section?",
+        "optionsCode": [],
+        "optionsText": [
+            "<footer>",
+            "<bottom>",
+            "<section>",
+            "<end>"
+        ],
+        "answer": "<footer>",
+        "description": "The <footer> element represents a footer for its nearest sectioning content or sectioning root element."
+    },
+    {
+        "id": 3,
+        "question": "Which tag is used to create a horizontal line in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<hr>",
+            "<line>",
+            "<hline>",
+            "<br>"
+        ],
+        "answer": "<hr>",
+        "description": "The <hr> tag creates a thematic break in an HTML page, often displayed as a horizontal line."
+    },
+    {
+        "id": 4,
+        "question": "Which tag is used to create a link to another document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<a>",
+            "<link>",
+            "<url>",
+            "<reference>"
+        ],
+        "answer": "<a>",
+        "description": "The <a> tag defines a hyperlink that links to another document or resource."
+    },
+    {
+        "id": 5,
+        "question": "What tag would you use to add a comment in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<comment>",
+            "// comment",
+            "<!-- comment -->",
+            "# comment"
+        ],
+        "answer": "<!-- comment -->",
+        "description": "HTML comments are added using the <!-- comment --> syntax, which is not displayed in the browser."
+    },
+    {
+        "id": 6,
+        "question": "Which attribute is used to specify the destination of a link?",
+        "optionsCode": [],
+        "optionsText": [
+            "href",
+            "src",
+            "link",
+            "url"
+        ],
+        "answer": "href",
+        "description": "The href attribute in an <a> tag specifies the URL of the page the link goes to."
+    },
+    {
+        "id": 7,
+        "question": "Which tag is used to display a picture on a web page?",
+        "optionsCode": [],
+        "optionsText": [
+            "<img>",
+            "<picture>",
+            "<image>",
+            "<src>"
+        ],
+        "answer": "<img>",
+        "description": "The <img> tag is used to embed an image in an HTML document."
+    },
+    {
+        "id": 8,
+        "question": "Which tag is used to define an input field where the user can enter data?",
+        "optionsCode": [],
+        "optionsText": [
+            "<input>",
+            "<data>",
+            "<form>",
+            "<field>"
+        ],
+        "answer": "<input>",
+        "description": "The <input> tag is used to create various types of user input fields in forms."
+    },
+    {
+        "id": 9,
+        "question": "What does the <br> tag do in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "Inserts a line break",
+            "Creates a new paragraph",
+            "Creates a horizontal rule",
+            "Inserts a break in the code"
+        ],
+        "answer": "Inserts a line break",
+        "description": "The <br> tag inserts a line break, allowing text to continue on the next line."
+    },
+    {
+        "id": 10,
+        "question": "What is the purpose of the <head> tag in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "To define the metadata of the document",
+            "To contain the main content of the page",
+            "To add styles to the document",
+            "To create the footer of the document"
+        ],
+        "answer": "To define the metadata of the document",
+        "description": "The <head> tag contains metadata, links to stylesheets, and scripts for the document."
+    },
+    {
+        "id": 11,
+        "question": "Which tag is used to create a checkbox in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<checkbox>",
+            "<input type='checkbox'>",
+            "<check>",
+            "<box>"
+        ],
+        "answer": "<input type='checkbox'>",
+        "description": "The <input type='checkbox'> tag creates a checkbox for user interaction."
+    },
+    {
+        "id": 12,
+        "question": "Which attribute is used to specify an image's alternative text?",
+        "optionsCode": [],
+        "optionsText": [
+            "alt",
+            "title",
+            "src",
+            "desc"
+        ],
+        "answer": "alt",
+        "description": "The 'alt' attribute in the <img> tag provides alternative text for the image if it cannot be displayed."
+    },
+    {
+        "id": 13,
+        "question": "Which HTML tag defines a navigation link?",
+        "optionsCode": [],
+        "optionsText": [
+            "<nav>",
+            "<navigation>",
+            "<link>",
+            "<menu>"
+        ],
+        "answer": "<nav>",
+        "description": "The <nav> tag is used to define a set of navigation links in a document."
+    },
+    {
+        "id": 14,
+        "question": "Which tag is used to define a single line of text?",
+        "optionsCode": [],
+        "optionsText": [
+            "<span>",
+            "<line>",
+            "<text>",
+            "<single>"
+        ],
+        "answer": "<span>",
+        "description": "The <span> tag is an inline container used to mark up a part of a text or a document."
+    },
+    {
+        "id": 15,
+        "question": "What is the correct HTML element to define emphasized text?",
+        "optionsCode": [],
+        "optionsText": [
+            "<em>",
+            "<strong>",
+            "<bold>",
+            "<italic>"
+        ],
+        "answer": "<em>",
+        "description": "The <em> tag is used to emphasize text, typically rendered in italics."
+    },
+    {
+        "id": 16,
+        "question": "Which HTML tag is used to define a table header?",
+        "optionsCode": [],
+        "optionsText": [
+            "<th>",
+            "<td>",
+            "<tr>",
+            "<thead>"
+        ],
+        "answer": "<th>",
+        "description": "The <th> tag defines a cell as a header in an HTML table."
+    },
+    {
+        "id": 17,
+        "question": "What does the <link> tag do?",
+        "optionsCode": [],
+        "optionsText": [
+            "Links to external resources",
+            "Defines a hyperlink",
+            "Creates a relationship between documents",
+            "Adds an image"
+        ],
+        "answer": "Links to external resources",
+        "description": "The <link> tag is used to link to external resources, primarily stylesheets."
+    },
+    {
+        "id": 18,
+        "question": "Which HTML element is used to define an ordered list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<ol>",
+            "<ul>",
+            "<list>",
+            "<item>"
+        ],
+        "answer": "<ol>",
+        "description": "The <ol> tag creates an ordered list, where items are numbered."
+    },
+    {
+        "id": 19,
+        "question": "What is the function of the <body> tag in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "Contains the main content of the document",
+            "Defines the header of the document",
+            "Specifies metadata for the document",
+            "Contains links to styles and scripts"
+        ],
+        "answer": "Contains the main content of the document",
+        "description": "The <body> tag contains all the contents of an HTML document, such as text, images, links, and more."
+    },
+    {
+        "id": 20,
+        "question": "Which tag is used to specify a line of text that should be underlined?",
+        "optionsCode": [],
+        "optionsText": [
+            "<u>",
+            "<underline>",
+            "<ins>",
+            "<line>"
+        ],
+        "answer": "<u>",
+        "description": "The <u> tag is used to underline text in an HTML document."
+    }
+]

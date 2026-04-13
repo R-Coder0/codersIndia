@@ -1,0 +1,262 @@
+[
+    {
+        "id": 1,
+        "question": "Which HTML element is used to define the main header of a document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<header>",
+            "<h1>",
+            "<head>",
+            "<title>"
+        ],
+        "answer": "<header>",
+        "description": "The <header> element is used to define the main header of a webpage."
+    },
+    {
+        "id": 2,
+        "question": "Which tag is used to define a navigation section in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<nav>",
+            "<section>",
+            "<footer>",
+            "<header>"
+        ],
+        "answer": "<nav>",
+        "description": "The <nav> tag is used to define a navigation section in HTML."
+    },
+    {
+        "id": 3,
+        "question": "Which tag is used to create a line break in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<br>",
+            "<hr>",
+            "<lb>",
+            "<break>"
+        ],
+        "answer": "<br>",
+        "description": "The <br> tag is used to create a line break in HTML."
+    },
+    {
+        "id": 4,
+        "question": "What is the correct HTML tag for inserting a horizontal line?",
+        "optionsCode": [],
+        "optionsText": [
+            "<hr>",
+            "<br>",
+            "<line>",
+            "<horizontal>"
+        ],
+        "answer": "<hr>",
+        "description": "The <hr> tag is used to insert a horizontal line in HTML."
+    },
+    {
+        "id": 5,
+        "question": "Which tag is used to create a checkbox input?",
+        "optionsCode": [],
+        "optionsText": [
+            "<input type='checkbox'>",
+            "<check>",
+            "<box>",
+            "<input type='check'>"
+        ],
+        "answer": "<input type='checkbox'>",
+        "description": "The <input type='checkbox'> tag is used to create a checkbox in HTML."
+    },
+    {
+        "id": 6,
+        "question": "Which attribute is used to specify an image URL in the <img> tag?",
+        "optionsCode": [],
+        "optionsText": [
+            "src",
+            "href",
+            "url",
+            "link"
+        ],
+        "answer": "src",
+        "description": "The 'src' attribute is used to define the image source URL in the <img> tag."
+    },
+    {
+        "id": 7,
+        "question": "Which HTML tag is used for creating an ordered list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<ol>",
+            "<ul>",
+            "<li>",
+            "<list>"
+        ],
+        "answer": "<ol>",
+        "description": "The <ol> tag is used to create an ordered list in HTML."
+    },
+    {
+        "id": 8,
+        "question": "What is the correct HTML element to define emphasized text?",
+        "optionsCode": [],
+        "optionsText": [
+            "<em>",
+            "<strong>",
+            "<i>",
+            "<b>"
+        ],
+        "answer": "<em>",
+        "description": "The <em> element is used to define emphasized text in HTML."
+    },
+    {
+        "id": 9,
+        "question": "Which HTML attribute is used to specify inline CSS?",
+        "optionsCode": [],
+        "optionsText": [
+            "style",
+            "css",
+            "stylesheet",
+            "class"
+        ],
+        "answer": "style",
+        "description": "The 'style' attribute is used for inline CSS in HTML."
+    },
+    {
+        "id": 10,
+        "question": "How do you add a tooltip to an element in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "title",
+            "tooltip",
+            "alt",
+            "hint"
+        ],
+        "answer": "title",
+        "description": "The 'title' attribute provides a tooltip when hovering over an element."
+    },
+    {
+        "id": 11,
+        "question": "Which HTML tag is used to define important text?",
+        "optionsCode": [],
+        "optionsText": [
+            "<strong>",
+            "<important>",
+            "<b>",
+            "<em>"
+        ],
+        "answer": "<strong>",
+        "description": "The <strong> tag is used to define important text in HTML."
+    },
+    {
+        "id": 12,
+        "question": "Which tag creates a text area for multiple lines of input?",
+        "optionsCode": [],
+        "optionsText": [
+            "<textarea>",
+            "<input type='text'>",
+            "<input type='textarea'>",
+            "<text>"
+        ],
+        "answer": "<textarea>",
+        "description": "The <textarea> tag creates a multi-line input field."
+    },
+    {
+        "id": 13,
+        "question": "What attribute specifies the text color in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "style='color'",
+            "font-color",
+            "text-color",
+            "background-color"
+        ],
+        "answer": "style='color'",
+        "description": "The 'style' attribute with 'color' specifies the text color in HTML."
+    },
+    {
+        "id": 14,
+        "question": "Which HTML attribute is used to specify the width of an <img> element?",
+        "optionsCode": [],
+        "optionsText": [
+            "width",
+            "size",
+            "length",
+            "dimensions"
+        ],
+        "answer": "width",
+        "description": "The 'width' attribute sets the width of an image in HTML."
+    },
+    {
+        "id": 15,
+        "question": "Which tag is used to define a paragraph in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<p>",
+            "<paragraph>",
+            "<para>",
+            "<text>"
+        ],
+        "answer": "<p>",
+        "description": "The <p> tag defines a paragraph in HTML."
+    },
+    {
+        "id": 16,
+        "question": "How do you add a comment in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<!-- comment -->",
+            "// comment",
+            "# comment",
+            "/* comment */"
+        ],
+        "answer": "<!-- comment -->",
+        "description": "HTML comments are added using <!-- and -->."
+    },
+    {
+        "id": 17,
+        "question": "Which HTML tag is used for creating a table row?",
+        "optionsCode": [],
+        "optionsText": [
+            "<tr>",
+            "<td>",
+            "<th>",
+            "<table-row>"
+        ],
+        "answer": "<tr>",
+        "description": "The <tr> tag is used to create a row in an HTML table."
+    },
+    {
+        "id": 18,
+        "question": "What does the 'alt' attribute in the <img> tag specify?",
+        "optionsCode": [],
+        "optionsText": [
+            "Alternative text for the image",
+            "Image title",
+            "Tooltip for the image",
+            "Background image"
+        ],
+        "answer": "Alternative text for the image",
+        "description": "The 'alt' attribute provides alternative text if the image can't be displayed."
+    },
+    {
+        "id": 19,
+        "question": "Which tag is used to add a form element in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<form>",
+            "<input>",
+            "<label>",
+            "<textarea>"
+        ],
+        "answer": "<form>",
+        "description": "The <form> tag is used to define a form in HTML."
+    },
+    {
+        "id": 20,
+        "question": "Which tag defines a table header in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<th>",
+            "<td>",
+            "<tr>",
+            "<header>"
+        ],
+        "answer": "<th>",
+        "description": "The <th> tag is used to define a header cell in a table."
+    }
+]

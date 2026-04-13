@@ -1,0 +1,262 @@
+[
+    {
+        "id": 1,
+        "question": "Which HTML tag is used to create a paragraph?",
+        "optionsCode": [],
+        "optionsText": [
+            "<paragraph>",
+            "<para>",
+            "<p>",
+            "<text>"
+        ],
+        "answer": "<p>",
+        "description": "The <p> tag is used to define a paragraph in HTML."
+    },
+    {
+        "id": 2,
+        "question": "What is the correct HTML tag for inserting a line break?",
+        "optionsCode": [],
+        "optionsText": [
+            "<lb>",
+            "<break>",
+            "<br>",
+            "<line>"
+        ],
+        "answer": "<br>",
+        "description": "The <br> tag inserts a line break in HTML."
+    },
+    {
+        "id": 3,
+        "question": "How do you create a hyperlink in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<link src='url'>",
+            "<a href='url'>Link</a>",
+            "<url href='url'>Link</url>",
+            "<hyperlink href='url'>Link</hyperlink>"
+        ],
+        "answer": "<a href='url'>Link</a>",
+        "description": "The <a> tag with an href attribute creates a hyperlink."
+    },
+    {
+        "id": 4,
+        "question": "Which tag is used to create an unordered list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<ol>",
+            "<list>",
+            "<ul>",
+            "<unordered>"
+        ],
+        "answer": "<ul>",
+        "description": "The <ul> tag is used to create an unordered (bulleted) list."
+    },
+    {
+        "id": 5,
+        "question": "How do you add an image in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<image src='image.jpg'>",
+            "<img href='image.jpg'>",
+            "<img src='image.jpg'>",
+            "<picture src='image.jpg'>"
+        ],
+        "answer": "<img src='image.jpg'>",
+        "description": "The <img> tag is used to add images with the src attribute specifying the image path."
+    },
+    {
+        "id": 6,
+        "question": "Which tag is used to define the largest heading in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<h1>",
+            "<heading>",
+            "<head>",
+            "<title>"
+        ],
+        "answer": "<h1>",
+        "description": "The <h1> tag defines the largest heading in HTML."
+    },
+    {
+        "id": 7,
+        "question": "What is the purpose of the <title> tag in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "To set the title displayed in the browser tab",
+            "To display a main heading",
+            "To add a hyperlink",
+            "To define a section"
+        ],
+        "answer": "To set the title displayed in the browser tab",
+        "description": "The <title> tag sets the title that appears on the browser tab."
+    },
+    {
+        "id": 8,
+        "question": "Which attribute is used to define an inline CSS style?",
+        "optionsCode": [],
+        "optionsText": [
+            "class",
+            "id",
+            "style",
+            "css"
+        ],
+        "answer": "style",
+        "description": "The 'style' attribute allows inline CSS styling within HTML tags."
+    },
+    {
+        "id": 9,
+        "question": "How do you specify the language of an HTML document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<meta lang='en'>",
+            "<html lang='en'>",
+            "<language='en'>",
+            "<doc lang='en'>"
+        ],
+        "answer": "<html lang='en'>",
+        "description": "The 'lang' attribute within the <html> tag specifies the document's language."
+    },
+    {
+        "id": 10,
+        "question": "Which tag is used for creating a drop-down list in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<dropdown>",
+            "<list>",
+            "<select>",
+            "<input>"
+        ],
+        "answer": "<select>",
+        "description": "The <select> tag creates a drop-down list, often paired with <option> tags."
+    },
+    {
+        "id": 11,
+        "question": "What is the correct way to add comments in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "// Comment",
+            "<!-- Comment -->",
+            "# Comment",
+            "** Comment **"
+        ],
+        "answer": "<!-- Comment -->",
+        "description": "HTML comments are added using <!-- and -->."
+    },
+    {
+        "id": 12,
+        "question": "Which tag is used to define a table cell in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<td>",
+            "<cell>",
+            "<table-cell>",
+            "<tr>"
+        ],
+        "answer": "<td>",
+        "description": "The <td> tag defines a cell within a table row."
+    },
+    {
+        "id": 13,
+        "question": "What attribute is used to specify the destination URL in an anchor (<a>) tag?",
+        "optionsCode": [],
+        "optionsText": [
+            "src",
+            "link",
+            "url",
+            "href"
+        ],
+        "answer": "href",
+        "description": "The 'href' attribute in an <a> tag specifies the link's destination URL."
+    },
+    {
+        "id": 14,
+        "question": "How can you open a link in a new tab?",
+        "optionsCode": [],
+        "optionsText": [
+            "target='_blank'",
+            "target='new'",
+            "window='new'",
+            "window='_blank'"
+        ],
+        "answer": "target='_blank'",
+        "description": "Using target='_blank' within an <a> tag opens the link in a new tab."
+    },
+    {
+        "id": 15,
+        "question": "What is the correct syntax for adding a background color in inline CSS?",
+        "optionsCode": [],
+        "optionsText": [
+            "bg-color: blue;",
+            "background-color: blue;",
+            "color: background blue;",
+            "background-blue: color;"
+        ],
+        "answer": "background-color: blue;",
+        "description": "The 'background-color' CSS property sets the background color."
+    },
+    {
+        "id": 16,
+        "question": "Which HTML tag is used to define important text?",
+        "optionsCode": [],
+        "optionsText": [
+            "<strong>",
+            "<b>",
+            "<em>",
+            "<i>"
+        ],
+        "answer": "<strong>",
+        "description": "The <strong> tag defines text with strong importance, typically displayed in bold."
+    },
+    {
+        "id": 17,
+        "question": "How do you make text italic in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<italic>",
+            "<i>",
+            "<em>",
+            "<it>"
+        ],
+        "answer": "<i>",
+        "description": "The <i> tag displays text in italics."
+    },
+    {
+        "id": 18,
+        "question": "What tag is used to group multiple form controls in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<fieldset>",
+            "<form-group>",
+            "<control-group>",
+            "<group>"
+        ],
+        "answer": "<fieldset>",
+        "description": "The <fieldset> tag groups related form controls and includes a visual border."
+    },
+    {
+        "id": 19,
+        "question": "Which attribute is used to specify an image's alternate text?",
+        "optionsCode": [],
+        "optionsText": [
+            "title",
+            "alt",
+            "src",
+            "description"
+        ],
+        "answer": "alt",
+        "description": "The 'alt' attribute provides alternate text for images if they don't load."
+    },
+    {
+        "id": 20,
+        "question": "What is the correct HTML element for playing video files?",
+        "optionsCode": [],
+        "optionsText": [
+            "<movie>",
+            "<video>",
+            "<media>",
+            "<play>"
+        ],
+        "answer": "<video>",
+        "description": "The <video> tag embeds video files, with controls specified by the 'controls' attribute."
+    }
+]

@@ -1,0 +1,132 @@
+[
+    {
+        "id": 1,
+        "question": "What HTML element is used to display a progress bar?",
+        "optionsCode": [],
+        "optionsText": [
+            "<progress>",
+            "<bar>",
+            "<meter>",
+            "<status>"
+        ],
+        "answer": "<progress>",
+        "description": "The <progress> tag is used to show the completion progress of a task."
+    },
+    {
+        "id": 2,
+        "question": "Which HTML attribute is used to define inline styles?",
+        "optionsCode": [],
+        "optionsText": [
+            "style",
+            "css",
+            "class",
+            "design"
+        ],
+        "answer": "style",
+        "description": "The 'style' attribute applies inline CSS directly to an HTML element."
+    },
+    {
+        "id": 3,
+        "question": "Which tag is used to create a drop-down list in a form?",
+        "optionsCode": [],
+        "optionsText": [
+            "<select>",
+            "<dropdown>",
+            "<list>",
+            "<input type='dropdown'>"
+        ],
+        "answer": "<select>",
+        "description": "The <select> tag creates a drop-down list in forms, typically with <option> elements."
+    },
+    {
+        "id": 4,
+        "question": "What HTML5 element is used to embed video content?",
+        "optionsCode": [],
+        "optionsText": [
+            "<video>",
+            "<embed>",
+            "<source>",
+            "<media>"
+        ],
+        "answer": "<video>",
+        "description": "The <video> element allows embedding of video files, with support for multiple sources."
+    },
+    {
+        "id": 5,
+        "question": "Which attribute specifies text shown if an image fails to load?",
+        "optionsCode": [],
+        "optionsText": [
+            "alt",
+            "title",
+            "caption",
+            "description"
+        ],
+        "answer": "alt",
+        "description": "The 'alt' attribute provides alternative text for an image if it can't be displayed."
+    },
+    {
+        "id": 6,
+        "question": "Which HTML element is used for marking important text?",
+        "optionsCode": [],
+        "optionsText": [
+            "<strong>",
+            "<b>",
+            "<highlight>",
+            "<mark>"
+        ],
+        "answer": "<strong>",
+        "description": "The <strong> tag indicates that text is of strong importance."
+    },
+    {
+        "id": 7,
+        "question": "Which HTML element is used to create a date input with a calendar popup?",
+        "optionsCode": [],
+        "optionsText": [
+            "<input type='date'>",
+            "<date>",
+            "<calendar>",
+            "<input type='calendar'>"
+        ],
+        "answer": "<input type='date'>",
+        "description": "<input type='date'> provides a date picker in supported browsers."
+    },
+    {
+        "id": 8,
+        "question": "What HTML5 tag is used to specify navigation links?",
+        "optionsCode": [],
+        "optionsText": [
+            "<nav>",
+            "<navigation>",
+            "<menu>",
+            "<links>"
+        ],
+        "answer": "<nav>",
+        "description": "The <nav> element is used to group navigation links, typically for a website’s main navigation."
+    },
+    {
+        "id": 9,
+        "question": "Which HTML attribute is used to specify the language of an element's content?",
+        "optionsCode": [],
+        "optionsText": [
+            "lang",
+            "locale",
+            "language",
+            "xml:lang"
+        ],
+        "answer": "lang",
+        "description": "The 'lang' attribute specifies the language for an element, helping with accessibility and SEO."
+    },
+    {
+        "id": 10,
+        "question": "Which tag is used to define metadata about an HTML document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<meta>",
+            "<head>",
+            "<header>",
+            "<data>"
+        ],
+        "answer": "<meta>",
+        "description": "The <meta> tag provides metadata such as character set, description, and keywords for the document."
+    }
+]

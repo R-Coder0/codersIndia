@@ -1,0 +1,132 @@
+[
+    {
+        "id": 21,
+        "question": "Which HTML5 element represents a group of options in a drop-down list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<optgroup>",
+            "<option>",
+            "<selectgroup>",
+            "<grouplist>"
+        ],
+        "answer": "<optgroup>",
+        "description": "The <optgroup> element is used within a <select> to group related <option> elements."
+    },
+    {
+        "id": 22,
+        "question": "Which attribute in the <input> tag is used to limit the number of characters in a text field?",
+        "optionsCode": [],
+        "optionsText": [
+            "maxlength",
+            "size",
+            "limit",
+            "maxchar"
+        ],
+        "answer": "maxlength",
+        "description": "The 'maxlength' attribute limits the number of characters a user can enter in a text field."
+    },
+    {
+        "id": 23,
+        "question": "Which HTML5 element is used to include text that should stand out, but not as strong as bold?",
+        "optionsCode": [],
+        "optionsText": [
+            "<mark>",
+            "<em>",
+            "<strong>",
+            "<highlight>"
+        ],
+        "answer": "<mark>",
+        "description": "The <mark> element highlights text, typically with a yellow background."
+    },
+    {
+        "id": 24,
+        "question": "Which HTML attribute is used to group <table> header, body, and footer sections?",
+        "optionsCode": [],
+        "optionsText": [
+            "<thead>, <tbody>, <tfoot>",
+            "<tablegroup>",
+            "<section>, <body>, <footer>",
+            "<table-segment>"
+        ],
+        "answer": "<thead>, <tbody>, <tfoot>",
+        "description": "The <thead>, <tbody>, and <tfoot> tags structure sections within an HTML table."
+    },
+    {
+        "id": 25,
+        "question": "Which HTML5 input type is used for entering an email address, with basic validation?",
+        "optionsCode": [],
+        "optionsText": [
+            "<input type='email'>",
+            "<input type='text'>",
+            "<input type='contact'>",
+            "<input type='mail'>"
+        ],
+        "answer": "<input type='email'>",
+        "description": "The <input type='email'> validates that the input matches a basic email format."
+    },
+    {
+        "id": 26,
+        "question": "Which HTML5 element is used to group form controls and labels in a web form?",
+        "optionsCode": [],
+        "optionsText": [
+            "<fieldset>",
+            "<formgroup>",
+            "<group>",
+            "<div>"
+        ],
+        "answer": "<fieldset>",
+        "description": "The <fieldset> element groups related form controls, often with a <legend> for labeling."
+    },
+    {
+        "id": 27,
+        "question": "Which HTML5 element is used to create a clickable link that references a document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<a>",
+            "<link>",
+            "<nav>",
+            "<href>"
+        ],
+        "answer": "<a>",
+        "description": "The <a> element is used to create hyperlinks to other documents or locations within the page."
+    },
+    {
+        "id": 28,
+        "question": "Which attribute in the <img> tag specifies the height of an image?",
+        "optionsCode": [],
+        "optionsText": [
+            "height",
+            "width",
+            "size",
+            "length"
+        ],
+        "answer": "height",
+        "description": "The 'height' attribute sets the height of the image in pixels or as a percentage."
+    },
+    {
+        "id": 29,
+        "question": "Which HTML5 element is used to display a tooltip when hovering over text?",
+        "optionsCode": [],
+        "optionsText": [
+            "title",
+            "tooltip",
+            "hint",
+            "label"
+        ],
+        "answer": "title",
+        "description": "The 'title' attribute shows a tooltip text when the user hovers over the element."
+    },
+    {
+        "id": 30,
+        "question": "Which HTML5 element is used to embed a browser plugin, such as Flash or PDF?",
+        "optionsCode": [],
+        "optionsText": [
+            "<embed>",
+            "<iframe>",
+            "<object>",
+            "<plugin>"
+        ],
+        "answer": "<embed>",
+        "description": "The <embed> tag inserts external content or plugins like Flash or PDF viewers."
+    }
+]

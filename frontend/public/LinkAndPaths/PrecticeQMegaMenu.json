@@ -1,0 +1,81 @@
+{"megamenudata": [
+    {
+      "id": 1,
+      "language": "HTML",
+      "path": "/html-prectice-q",
+      "iconPath": "html"
+    },
+    {
+      "id": 2,
+      "language": "CSS",
+      "path": "/css-prectice-q",
+      "iconPath": "css"
+    },
+    {
+      "id": 3,
+      "language": "JavaScript",
+      "path": "/js-prectice-q",
+      "iconPath": "js"
+    },
+    {
+      "id": 4,
+      "language": "React.js",
+      "path": "/reactjs-prectice-q",
+      "iconPath": "react"
+    },
+    {
+      "id": 5,
+      "language": "Python",
+      "path": "/python-prectice-q",
+      "iconPath": "python"
+    },
+    {
+      "id": 6,
+      "language": "jQuery",
+      "path": "/jquery-prectice-q",
+      "iconPath": "jquery"
+    },
+    {
+      "id": 7,
+      "language": "Node.js",
+      "path": "/nodejs-prectice-q",
+      "iconPath": "nodejs"
+    },
+    {
+      "id": 8,
+      "language": "Express.js",
+      "path": "/expressjs-prectice-q",
+      "iconPath": "expressjs"
+    },
+    {
+      "id": 9,
+      "language": "MongoDB",
+      "path": "/mongodb-prectice-q",
+      "iconPath": "mongodb"
+    },
+    {
+      "id": 10,
+      "language": "MySQL",
+      "path": "/mysql-prectice-q",
+      "iconPath": "mysql"
+    },
+    {
+      "id": 11,
+      "language": "Numpy",
+      "path": "/numpy-prectice-q",
+      "iconPath": "numpy"
+    },
+    {
+      "id": 12,
+      "language": "Pandas",
+      "path": "/pandas-prectice-q",
+      "iconPath": "pandas"
+    },
+    {
+      "id": 13,
+      "language": "Bootstrap",
+      "path": "/bootstrap-prectice-q",
+      "iconPath": "bs"
+    }
+  ]
+}

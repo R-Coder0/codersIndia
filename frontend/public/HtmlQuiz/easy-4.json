@@ -1,0 +1,262 @@
+[
+    {
+        "id": 1,
+        "question": "Which HTML tag is used to make text bold?",
+        "optionsCode": [],
+        "optionsText": [
+            "<b>",
+            "<strong>",
+            "<bold>",
+            "<em>"
+        ],
+        "answer": "<b>",
+        "description": "The <b> tag makes text bold, often without adding extra importance."
+    },
+    {
+        "id": 2,
+        "question": "Which attribute would you use to open a link in a new browser tab?",
+        "optionsCode": [],
+        "optionsText": [
+            "target='_blank'",
+            "new='tab'",
+            "open='new'",
+            "rel='new'"
+        ],
+        "answer": "target='_blank'",
+        "description": "Setting target='_blank' in an <a> tag opens the link in a new tab."
+    },
+    {
+        "id": 3,
+        "question": "What does the <title> tag define in an HTML document?",
+        "optionsCode": [],
+        "optionsText": [
+            "The title displayed on the browser tab",
+            "The title inside the page body",
+            "The main header of the page",
+            "The name of the HTML document"
+        ],
+        "answer": "The title displayed on the browser tab",
+        "description": "The <title> tag sets the text shown on the browser tab or title bar."
+    },
+    {
+        "id": 4,
+        "question": "Which tag is used for creating a dropdown list in a form?",
+        "optionsCode": [],
+        "optionsText": [
+            "<select>",
+            "<dropdown>",
+            "<option>",
+            "<list>"
+        ],
+        "answer": "<select>",
+        "description": "The <select> tag is used to create a dropdown list, and <option> tags define the items."
+    },
+    {
+        "id": 5,
+        "question": "Which HTML attribute specifies a unique identifier for an element?",
+        "optionsCode": [],
+        "optionsText": [
+            "id",
+            "class",
+            "name",
+            "identity"
+        ],
+        "answer": "id",
+        "description": "The 'id' attribute uniquely identifies an HTML element on the page."
+    },
+    {
+        "id": 6,
+        "question": "How do you define a cell in an HTML table?",
+        "optionsCode": [],
+        "optionsText": [
+            "<td>",
+            "<tr>",
+            "<cell>",
+            "<table>"
+        ],
+        "answer": "<td>",
+        "description": "The <td> tag defines a cell within a table row in HTML."
+    },
+    {
+        "id": 7,
+        "question": "Which tag creates an inline frame within an HTML document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<iframe>",
+            "<frame>",
+            "<embed>",
+            "<inline>"
+        ],
+        "answer": "<iframe>",
+        "description": "The <iframe> tag is used to embed an HTML document within the current document."
+    },
+    {
+        "id": 8,
+        "question": "Which HTML tag defines a division or section in a document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<div>",
+            "<section>",
+            "<span>",
+            "<container>"
+        ],
+        "answer": "<div>",
+        "description": "The <div> tag is used as a container for HTML elements, typically for styling purposes."
+    },
+    {
+        "id": 9,
+        "question": "Which tag is used to insert a JavaScript file in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<script>",
+            "<js>",
+            "<code>",
+            "<javascript>"
+        ],
+        "answer": "<script>",
+        "description": "The <script> tag is used to insert JavaScript in an HTML file, either inline or linked."
+    },
+    {
+        "id": 10,
+        "question": "What is the correct HTML tag for inserting a background image?",
+        "optionsCode": [],
+        "optionsText": [
+            "style='background-image'",
+            "<img>",
+            "<background>",
+            "background-image"
+        ],
+        "answer": "style='background-image'",
+        "description": "Use the style attribute with 'background-image' to set a background image for an element."
+    },
+    {
+        "id": 11,
+        "question": "Which attribute specifies the URL for a link in the <a> tag?",
+        "optionsCode": [],
+        "optionsText": [
+            "href",
+            "link",
+            "src",
+            "url"
+        ],
+        "answer": "href",
+        "description": "The 'href' attribute in an <a> tag specifies the URL of the linked page."
+    },
+    {
+        "id": 12,
+        "question": "Which tag is used to define the metadata for an HTML document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<meta>",
+            "<metadata>",
+            "<header>",
+            "<info>"
+        ],
+        "answer": "<meta>",
+        "description": "The <meta> tag defines metadata, such as character set, description, and keywords for the HTML document."
+    },
+    {
+        "id": 13,
+        "question": "Which tag is used to define an unordered list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<ul>",
+            "<ol>",
+            "<li>",
+            "<list>"
+        ],
+        "answer": "<ul>",
+        "description": "The <ul> tag is used to create an unordered (bulleted) list in HTML."
+    },
+    {
+        "id": 14,
+        "question": "Which attribute in the <form> tag specifies where to send form data?",
+        "optionsCode": [],
+        "optionsText": [
+            "action",
+            "method",
+            "href",
+            "target"
+        ],
+        "answer": "action",
+        "description": "The 'action' attribute in a <form> tag specifies the URL to which form data is sent."
+    },
+    {
+        "id": 15,
+        "question": "What attribute is used to specify the character encoding for an HTML document?",
+        "optionsCode": [],
+        "optionsText": [
+            "charset",
+            "encoding",
+            "type",
+            "char"
+        ],
+        "answer": "charset",
+        "description": "The 'charset' attribute in the <meta> tag defines the character encoding for an HTML document."
+    },
+    {
+        "id": 16,
+        "question": "What attribute controls the input type for an input field?",
+        "optionsCode": [],
+        "optionsText": [
+            "type",
+            "input",
+            "format",
+            "control"
+        ],
+        "answer": "type",
+        "description": "The 'type' attribute in an <input> tag specifies the type of input field, such as text, password, email, etc."
+    },
+    {
+        "id": 17,
+        "question": "Which HTML element is used to specify an address?",
+        "optionsCode": [],
+        "optionsText": [
+            "<address>",
+            "<location>",
+            "<site>",
+            "<area>"
+        ],
+        "answer": "<address>",
+        "description": "The <address> element is used to specify contact information for the author or owner of a document."
+    },
+    {
+        "id": 18,
+        "question": "Which tag is used to define a section in a document, like chapters or parts?",
+        "optionsCode": [],
+        "optionsText": [
+            "<section>",
+            "<div>",
+            "<part>",
+            "<article>"
+        ],
+        "answer": "<section>",
+        "description": "The <section> tag is used to define a section in an HTML document, such as chapters, headers, or footers."
+    },
+    {
+        "id": 19,
+        "question": "What is the correct HTML tag for creating a numbered list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<ol>",
+            "<ul>",
+            "<li>",
+            "<dl>"
+        ],
+        "answer": "<ol>",
+        "description": "The <ol> tag is used to create an ordered (numbered) list in HTML."
+    },
+    {
+        "id": 20,
+        "question": "What attribute would you use to make an input field read-only?",
+        "optionsCode": [],
+        "optionsText": [
+            "readonly",
+            "disable",
+            "locked",
+            "uneditable"
+        ],
+        "answer": "readonly",
+        "description": "The 'readonly' attribute makes an input field uneditable, though it remains visible."
+    }
+]

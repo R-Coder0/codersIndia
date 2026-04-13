@@ -1,0 +1,262 @@
+[
+    {
+        "id": 1,
+        "question": "Which HTML tag is used to display a horizontal line?",
+        "optionsCode": [],
+        "optionsText": [
+            "<hr>",
+            "<line>",
+            "<br>",
+            "<hline>"
+        ],
+        "answer": "<hr>",
+        "description": "The <hr> tag inserts a horizontal line in HTML."
+    },
+    {
+        "id": 2,
+        "question": "What tag is used to create a checkbox in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<checkbox>",
+            "<input type='checkbox'>",
+            "<box>",
+            "<check>"
+        ],
+        "answer": "<input type='checkbox'>",
+        "description": "The <input> tag with type='checkbox' creates a checkbox."
+    },
+    {
+        "id": 3,
+        "question": "Which tag is used for creating an ordered (numbered) list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<ul>",
+            "<ol>",
+            "<list>",
+            "<order>"
+        ],
+        "answer": "<ol>",
+        "description": "The <ol> tag is used for creating an ordered list with numbered items."
+    },
+    {
+        "id": 4,
+        "question": "How do you add a tooltip to an element in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "alt='Tooltip text'",
+            "title='Tooltip text'",
+            "tooltip='Tooltip text'",
+            "hover='Tooltip text'"
+        ],
+        "answer": "title='Tooltip text'",
+        "description": "The 'title' attribute adds a tooltip that appears when the user hovers over an element."
+    },
+    {
+        "id": 5,
+        "question": "Which attribute specifies the width of an image in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "size",
+            "length",
+            "width",
+            "dimension"
+        ],
+        "answer": "width",
+        "description": "The 'width' attribute in the <img> tag specifies the image's width."
+    },
+    {
+        "id": 6,
+        "question": "How do you define a table row in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<tr>",
+            "<td>",
+            "<row>",
+            "<table-row>"
+        ],
+        "answer": "<tr>",
+        "description": "The <tr> tag defines a row in an HTML table."
+    },
+    {
+        "id": 7,
+        "question": "What HTML attribute is used to merge table cells horizontally?",
+        "optionsCode": [],
+        "optionsText": [
+            "merge",
+            "colspan",
+            "rowspan",
+            "span"
+        ],
+        "answer": "colspan",
+        "description": "The 'colspan' attribute in the <td> tag merges cells horizontally."
+    },
+    {
+        "id": 8,
+        "question": "Which tag is used to create a drop-down list option in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<dropdown>",
+            "<list-item>",
+            "<option>",
+            "<select-item>"
+        ],
+        "answer": "<option>",
+        "description": "The <option> tag defines individual options within a <select> drop-down list."
+    },
+    {
+        "id": 9,
+        "question": "How do you specify text in HTML that should appear bold?",
+        "optionsCode": [],
+        "optionsText": [
+            "<b>",
+            "<bold>",
+            "<strong>",
+            "<em>"
+        ],
+        "answer": "<b>",
+        "description": "The <b> tag makes text appear bold, although <strong> is used for important text."
+    },
+    {
+        "id": 10,
+        "question": "Which attribute specifies the text color in HTML using inline CSS?",
+        "optionsCode": [],
+        "optionsText": [
+            "bgcolor",
+            "color",
+            "font-color",
+            "text-color"
+        ],
+        "answer": "color",
+        "description": "The 'color' attribute in inline CSS sets the text color of an element."
+    },
+    {
+        "id": 11,
+        "question": "Which tag is used to define a form in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<input>",
+            "<form>",
+            "<field>",
+            "<fieldset>"
+        ],
+        "answer": "<form>",
+        "description": "The <form> tag is used to create a form for user input in HTML."
+    },
+    {
+        "id": 12,
+        "question": "How do you specify an image as a background in HTML using inline CSS?",
+        "optionsCode": [],
+        "optionsText": [
+            "background-image: url('image.jpg');",
+            "bg: url('image.jpg');",
+            "background: image('image.jpg');",
+            "image: background('image.jpg');"
+        ],
+        "answer": "background-image: url('image.jpg');",
+        "description": "The 'background-image' CSS property sets an image as the background."
+    },
+    {
+        "id": 13,
+        "question": "Which tag is used to embed audio files in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<sound>",
+            "<audio>",
+            "<music>",
+            "<play>"
+        ],
+        "answer": "<audio>",
+        "description": "The <audio> tag is used to embed audio files with optional controls."
+    },
+    {
+        "id": 14,
+        "question": "What attribute in the <img> tag is used to define the image path?",
+        "optionsCode": [],
+        "optionsText": [
+            "path",
+            "href",
+            "src",
+            "link"
+        ],
+        "answer": "src",
+        "description": "The 'src' attribute specifies the path or URL for an image in the <img> tag."
+    },
+    {
+        "id": 15,
+        "question": "Which tag is used to define italicized text with emphasis?",
+        "optionsCode": [],
+        "optionsText": [
+            "<em>",
+            "<italic>",
+            "<strong>",
+            "<i>"
+        ],
+        "answer": "<em>",
+        "description": "The <em> tag italicizes text and implies emphasis."
+    },
+    {
+        "id": 16,
+        "question": "How do you define a table header in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<th>",
+            "<tr>",
+            "<thead>",
+            "<header>"
+        ],
+        "answer": "<th>",
+        "description": "The <th> tag defines a table header cell, typically bolded and centered."
+    },
+    {
+        "id": 17,
+        "question": "What tag is used to add metadata to an HTML document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<meta>",
+            "<data>",
+            "<info>",
+            "<metadata>"
+        ],
+        "answer": "<meta>",
+        "description": "The <meta> tag provides metadata, such as keywords and descriptions, for search engines and browsers."
+    },
+    {
+        "id": 18,
+        "question": "How do you define a text input field in an HTML form?",
+        "optionsCode": [],
+        "optionsText": [
+            "<textfield>",
+            "<input type='text'>",
+            "<form-input>",
+            "<textbox>"
+        ],
+        "answer": "<input type='text'>",
+        "description": "The <input> tag with type='text' defines a single-line text input field."
+    },
+    {
+        "id": 19,
+        "question": "Which HTML tag is used to add an item in a list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<list>",
+            "<item>",
+            "<li>",
+            "<ul-item>"
+        ],
+        "answer": "<li>",
+        "description": "The <li> tag is used to define an item in both ordered (<ol>) and unordered (<ul>) lists."
+    },
+    {
+        "id": 20,
+        "question": "What is the purpose of the <noscript> tag in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "It provides content if JavaScript is disabled.",
+            "It displays a warning for older browsers.",
+            "It disables JavaScript on the page.",
+            "It adds a script when JavaScript is missing."
+        ],
+        "answer": "It provides content if JavaScript is disabled.",
+        "description": "The <noscript> tag defines alternate content if the user's browser has JavaScript disabled."
+    }
+]

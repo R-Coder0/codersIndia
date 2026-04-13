@@ -1,0 +1,142 @@
+[
+  {
+      "id": 1,
+      "questionText": "How do you print the top-level keys of the life dictionary?",
+      "questionCode":[],
+      "optionsCode": [],
+      "optionsText": [
+          "print(life.keys())",
+          "print(life.top_keys())",
+          "print(list(life))",
+          "print(life.get_top_keys())"
+      ],
+      "answer": "print(life.keys())",
+      "description": "To print the top-level keys of the life dictionary, use life.keys() which returns a view of the dictionary's keys. Converting this view to a list, if needed, will show the keys."
+  },
+  {
+      "id": 2,
+      "questionText": "Print the keys for life['animals'].",
+      "questionCode":[],
+      "optionsCode": [],
+      "optionsText": [
+          "print(life['animals'].keys())",
+          "print(life['animals'].items())",
+          "print(life['animals'].values())",
+          "print(life['animals'].get_keys())"
+      ],
+      "answer": "print(life['animals'].keys())",
+      "description": "To print the keys of the dictionary stored under life['animals'], use life['animals'].keys(). This will give a view of the keys for the nested dictionary."
+  },
+  {
+      "id": 3,
+      "questionText": "Print the values for life['animals']['cats']",
+      "questionCode":[],
+      "optionsCode": [],
+      "optionsText": [
+          "print(life['animals']['cats'])",
+          "print(life['animals']['cats'].values())",
+          "print(life['animals']['cats'].items())",
+          "print(life['animals']['cats'].keys())"
+      ],
+      "answer": "print(life['animals']['cats'])",
+      "description": "To print the values for life['animals']['cats'], you directly access life['animals']['cats'] which is a list of cat names. Using .values() or .items() is not applicable here since it's a list, not a dictionary."
+  },
+  {
+      "id": 4,
+      "questionText": "How do you write a set of conditional tests to print 'too low' if guess_me\nis less than 7, 'too high' if greater than 7, and 'just right' if equal to 7,\nafter assigning the value 7 to guess_me?",
+      "questionCode":[],
+      "optionsText": [],
+      "optionsCode": [
+          "guess_me = 7\nif guess_me < 7:\n    print('too low')\nelif guess_me > 7:\n    print('too high')\nelse:\n    print('just right')",
+          "guess_me = 7\nif guess_me > 7:\n    print('too low')\nelif guess_me < 7:\n    print('too high')\nelse:\n    print('just right')",
+          "guess_me = 7\nif guess_me == 7:\n    print('too low')\nelif guess_me < 7:\n    print('too high')\nelse:\n    print('just right')",
+          "guess_me = 7\nif guess_me < 7:\n    print('too high')\nelif guess_me == 7:\n    print('too high')\nelse:\n    print('just right')"
+      ],
+      "answer": "guess_me = 7\nif guess_me < 7:\n    print('too low')\nelif guess_me > 7:\n    print('too high')\nelse:\n    print('just right')",
+      "description": "Assign the value 7 to guess_me, then use if, elif, and else statements to compare guess_me and print the appropriate message based on whether it's less than, greater than, or equal to 7."
+  },
+  {
+      "id": 5,
+      "questionText": "Assign the value 7 to the variable guess_me and the value 1 to the variable start.\nWrite a while loop that compares start with guess_me. Print too low\nif start is less than guess_me. If start equals guess_me, print 'found it!' and exit the loop.\nIf start is greater than guess_me, print 'oops' and exit the loop.\nIncrement start at the end of the loop.",
+      "questionCode":[],
+      "optionsText": [],
+      "optionsCode": [
+          "guess_me = 7\nstart = 1\nwhile start <= guess_me:\n    if start < guess_me:\n        print('too low')\n    elif start == guess_me:\n        print('found it!')\n        break\n    start += 1\nelse:\n    print('oops')",
+          "guess_me = 7\nstart = 1\nwhile start <= guess_me:\n    if start > guess_me:\n        print('oops')\n        break\n    elif start == guess_me:\n        print('found it!')\n        break\n    else:\n        print('too low')\n    start += 1",
+          "guess_me = 7\nstart = 1\nwhile start <= guess_me:\n    if start == guess_me:\n        print('found it!')\n        break\n    elif start > guess_me:\n        print('oops')\n        break\n    else:\n        print('too low')\n    start += 1",
+          "guess_me = 7\nstart = 1\nwhile start <= guess_me:\n    if start == guess_me:\n        print('oops')\n        break\n    elif start > guess_me:\n        print('too low')\n        break\n    else:\n        print('found it!')\n    start += 1"
+      ],
+      "answer": "guess_me = 7\nstart = 1\nwhile start <= guess_me:\n    if start == guess_me:\n        print('found it!')\n        break\n    elif start > guess_me:\n        print('oops')\n        break\n    else:\n        print('too low')\n    start += 1",
+      "description": "Assign 7 to guess_me and 1 to start. The loop compares start with guess_me, printing 'too low' if start is less, 'found it!' if they are equal (and exits the loop), or 'oops' if start exceeds guess_me (and exits the loop). The variable start is incremented at the end of each iteration."
+  },
+  {
+      "id": 6,
+      "questionText": "What function do you use to open a file in Python for reading?",
+      "questionCode":[],
+      "optionsCode": [],
+      "optionsText": [
+          "open('file.txt', 'r')",
+          "open_file('file.txt')",
+          "file.open()",
+          "openfile('file.txt')"
+      ],
+      "answer": "open('file.txt', 'r')",
+      "description": "To open a file in Python for reading, use the open() function with 'r' mode (e.g., open('file.txt', 'r'))."
+  },
+  {
+      "id": 7,
+      "questionText": "Which of the following options reverses a list in Python?",
+      "questionCode":[],
+      "optionsCode": [],
+      "optionsText": [
+          "list.reverse()",
+          "reversed(list)",
+          "list[::-1]",
+          "All of the above"
+      ],
+      "answer": "All of the above",
+      "description": "In Python, you can reverse a list by using list.reverse(), reversed(list), or list[::-1]."
+  },
+  {
+      "id": 8,
+      "questionText": "What function is used to convert a list into a set in Python?",
+      "questionCode":[],
+      "optionsCode": [],
+      "optionsText": [
+          "set(list)",
+          "convert_to_set(list)",
+          "make_set(list)",
+          "list.to_set()"
+      ],
+      "answer": "set(list)",
+      "description": "To convert a list into a set in Python, use set(list). This removes duplicates and orders elements randomly."
+  },
+  {
+      "id": 9,
+      "questionText": "How do you add an element to a set in Python?",
+      "questionCode":[],
+      "optionsCode": [],
+      "optionsText": [
+          "set.add(element)",
+          "set.append(element)",
+          "set.insert(element)",
+          "set.add_item(element)"
+      ],
+      "answer": "set.add(element)",
+      "description": "To add an element to a set in Python, use the add() method (e.g., set.add(element))."
+  },
+  {
+      "id": 10,
+      "questionText": "What operator is used for list concatenation in Python?",
+      "questionCode":[],
+      "optionsCode": [],
+      "optionsText": [
+          "+",
+          "*",
+          "&",
+          "||"
+      ],
+      "answer": "+",
+      "description": "In Python, the + operator is used to concatenate lists."
+  }
+]

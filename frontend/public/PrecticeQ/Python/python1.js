@@ -1,0 +1,561 @@
+{
+    "examSheet" : [
+      {
+        "id": 1,
+        "title": "Take the input from user and find whether number is prime or not?",
+        "solution1":[ "number = int(input(\"Enter the number to check\"))\nif number > 1:\n    for i in range(2, number):\n        if number % i == 0:\n            print(f\"{number} is not a prime number.\")\n            break\n    else:\n        print(f\"{number} is a prime number.\")\nelse:\n    print(f\"{number} is not a prime number.\")"],
+        "solution2":["number = int(input(\"Enter the number to check\"))\nif number > 1:\n    for i in range(2, int(number**0.5)):\n        # In this logic, the range function will work from 2 to the square root of the number\n        if number % i == 0:\n            print(f\"{number} is not a prime number.\")\n            break\n    else:\n        print(f\"{number} is a prime number.\")\nelse:\n    print(f\"{number} is not a prime number.\")"],
+        "solution3":["def primechecker(number):\n    if number > 1:\n        for i in range(2, int(number**0.5)):\n            if number % i == 0:\n                return False\n                break\n    return True\n\nif __name__ == \"__main__\":\n    try:\n        number = int(input(\"Enter the number to check\"))\n        if primechecker(number):\n            print(f\"{number} is a prime number.\")\n        else:\n            print(f\"{number} is not a prime number.\")\n    except:\n        print(\"ENTER A VALID NUMBER\")"],
+        "solution4":["class PrimeChecker:\n    def __init__(self, number):\n        self.number = number\n    \n    def is_prime(self):\n        if self.number <= 1:\n            return False\n        for i in range(2, int(self.number**0.5) + 1):\n            if self.number % i == 0:\n                return False\n        \n        return True\n\nif __name__ == \"__main__\":\n    num = int(input(\"Enter a number: \"))\n\n    prime_checker = PrimeChecker(num)\n\n    if prime_checker.is_prime():\n        print(f\"{num} is a prime number.\")\n    else:\n        print(f\"{num} is not a prime number.\")"],
+        "description": "Prime numbers are number which are divide by 1 or themselves only.",
+        "example": ["13 is a prime number.", "97 is a prime number."],
+        "expectedOutput": ["True if the number is prime.", "False if the number is not prime."]
+      },
+      {
+        "id": 2,
+        "title": "Reverse String",
+        "solution1":["user_input = input(\"ENTER THE STRING WHICH IS TO BE REVERSED\")\nreversed = \"\"\nfor i in user_input:\n    reversed = i + reversed\nprint(reversed)"],
+        "solution2":["def reverse(user_input):\n    reversed_str = \"\"\n    for i in user_input:\n        reversed_str = i + reversed_str\n    return reversed_str \n\nif __name__ == \"__main__\":\n    try:\n        user_input = input(\"Enter the string : \")\n        result = reverse(user_input)\n        print(\"reversed string is: \", result)\n    except:\n        print(\"SOMETHING WENT WRONG\")"],
+        "solution3":["class StringReversal:\n    def __init__(self, user_input):\n        self.user_input = user_input  # Store the user input as an instance variable\n\n    def reverse(self):\n        reversed_str = \"\"  # Initialize an empty string for reversed result\n        for char in self.user_input:  # Loop through each character in the input string\n            reversed_str = char + reversed_str  # Prepend character to reverse the string\n        return reversed_str  # Return the reversed string\n\nif __name__ == \"__main__\":\n    try:\n        user_input = input(\"Enter the string: \")  # Take user input\n        string_reversal = StringReversal(user_input)  # Create an instance of StringReversal\n        result = string_reversal.reverse()  # Call the reverse method to get the reversed string\n        print(\"Reversed string:\", result)  # Print the reversed string\n    except Exception as e:\n        print(\"SOMETHING WENT WRONG:\", e)  # Print any error that occurs"],
+        "solution4":[],
+        "description": "Reverse the string using a for loop.",
+        "example": "Input: 'Python'",
+        "expectedOutput": "'nohtyP'"
+      },
+      {
+        "id": 3,
+        "title": "Palindrome Check",
+        "solution1":["user_input = input(\"ENTER THE OBJECT TO BE CHECKED\")\npalindrom = \"\"\nplaindrom = user_input[::-1]\nif plaindrom == user_input:\n    print(\"IT'S A PALINDROME\")\nelse:\n    print(\"IT'S NOT A PALINDROME\")"],
+        "solution2":["def plaindrom_checker(user_input):\n    palindrom = \"\"\n    plaindrom = user_input[::-1]\n    if plaindrom == user_input:\n        return True\n    else:\n        return False\n\nif __name__ == \"__main__\":\n    try:\n        user_input = input(\"ENTER THE OBJECT : \")\n        if plaindrom_checker(user_input):\n            print(f\"{user_input} is a palindrome\")\n        else:\n            print(f\"{user_input} is not a palindrome\")\n    except Exception as e:\n        print(\"SOMETHING WENT WRONG \", e)"],
+        "solution3":["class PalindromeChecker:\n    def __init__(self, user_input):\n        self.user_input = user_input  # Store the user input as an instance variable\n\n    def is_palindrome(self):\n        # Reverse the input string using slicing\n        reversed_input = self.user_input[::-1]\n        \n        # Check if the reversed string matches the original input\n        return reversed_input == self.user_input\n\nif __name__ == \"__main__\":\n    try:\n        user_input = input(\"ENTER THE OBJECT: \")\n        \n        # Create an instance of the PalindromeChecker class\n        checker = PalindromeChecker(user_input)\n        \n        # Check if the input is a palindrome\n        if checker.is_palindrome():\n            print(f\"'{user_input}' is a palindrome.\")\n        else:\n            print(f\"'{user_input}' is not a palindrome.\")\n            \n    except Exception as e:\n        print(\"SOMETHING WENT WRONG:\", e)"],
+        "solution4":["class PalindromeChecker:\n    def __init__(self, user_input):\n        self.user_input = user_input  # Store the user input as an instance variable\n\n    def is_palindrome(self):\n        left, right = 0, len(self.user_input) - 1\n        \n        # Compare characters from both ends moving towards the center\n        while left < right:\n            if self.user_input[left] != self.user_input[right]:\n                return False  # If characters don't match, it's not a palindrome\n            left += 1\n            right -= 1\n        \n        return True  # If the loop completes, the string is a palindrome\n\nif __name__ == \"__main__\":\n    try:\n        user_input = input(\"ENTER THE OBJECT: \")\n        \n        # Create an instance of the PalindromeChecker class\n        checker = PalindromeChecker(user_input)\n        \n        # Check if the input is a palindrome\n        if checker.is_palindrome():\n            print(f\"'{user_input}' is a palindrome.\")\n        else:\n            print(f\"'{user_input}' is not a palindrome.\")\n            \n    except Exception as e:\n        print(\"SOMETHING WENT WRONG:\", e)"
+],
+        "description": "Check whether a given string is a palindrome.",
+        "example": "Input: 'mom'",
+        "expectedOutput": "'mom' is a palindrome."
+      },
+      {
+        "id": 4,
+        "title": "Calculate Factorial",
+        "solution1":["user_input = int(input(\"ENTER THE NUMBER\"))\nstart = 1\nfor i in range(1, user_input + 1):\n    start *= i\n\nprint(start)"],
+        "solution2":["def factorial_check(user_input):\n    start = 1\n    for i in range(1, user_input + 1):\n        start *= i\n    return start\n\nif __name__ == \"__main__\":\n    try:\n        user_input = int(input(\"ENTER THE NUMBER\"))\n        result = factorial_check(user_input)\n        print(\"FACTORIAL IS : \", result)\n    except Exception as e:\n        print(\"SOMETHING WENT WRONG\", e)"],
+        "solution3":["class FactorialCalculator:\n    def __init__(self, number):\n        self.number = number  # Initialize the number for which factorial needs to be calculated\n\n    def calculate_factorial(self):\n        result = 1\n        for i in range(1, self.number + 1):\n            result *= i\n        return result\n\nif __name__ == \"__main__\":\n    try:\n        user_input = int(input(\"ENTER THE NUMBER: \"))\n        # Create an instance of FactorialCalculator with the user input\n        calculator = FactorialCalculator(user_input)\n        \n        # Calculate factorial using the class method\n        result = calculator.calculate_factorial()\n        \n        print(f\"FACTORIAL IS: {result}\")\n        \n    except Exception as e:\n        print(\"SOMETHING WENT WRONG:\", e)"],
+        "solution4":[],
+        "description": "Calculate the factorial of a number.",
+        "example": "Input: 5",
+        "expectedOutput": "120"
+      },
+      {
+        "id": 5,
+        "title": "Find Second Largest",
+        "solution1":["numbers = list(map(int, input(\"Enter a list of numbers separated by spaces: \").split()))\n\nlargest = second_largest = float('-inf')\n\nfor num in numbers:\n    if num > largest:\n        second_largest = largest\n        largest = num\n    elif num > second_largest and num != largest:\n        second_largest = num\n\nif second_largest == float('-inf'):\n    print(\"There is no second largest element.\")\nelse:\n    print(f\"The second largest element is: {second_largest}\")"],
+        "solution2":["def find_second_largest(lst):\n    largest = second_largest = float('-inf')  \n\n    for num in lst:\n        if num > largest:\n            second_largest = largest\n            largest = num\n        elif num > second_largest and num != largest:\n            second_largest = num\n\n    if second_largest == float('-inf'):\n        return None  \n    return second_largest\n\nnumbers = list(map(int, input(\"Enter a list of numbers separated by spaces: \").split()))\n\nsecond_largest = find_second_largest(numbers)\n\nif second_largest is None:\n    print(\"There is no second largest element.\")\nelse:\n    print(f\"The second largest element is: {second_largest}\")"],
+        "solution3":["class SecondLargestFinder:\n    def __init__(self, numbers):\n        self.numbers = numbers  \n\n    # Method to find the second largest element\n    def find_second_largest(self):\n        largest = second_largest = float('-inf') \n\n        for num in self.numbers:\n            if num > largest:\n                second_largest = largest\n                largest = num\n            elif num > second_largest and num != largest:\n                second_largest = num\n\n        \n        if second_largest == float('-inf'):\n            return None  \n        return second_largest\n\nnumbers = list(map(int, input(\"Enter a list of numbers separated by spaces: \").split()))\n\nfinder = SecondLargestFinder(numbers)\n\nsecond_largest = finder.find_second_largest()\n\nif second_largest is None:\n    print(\"There is no second largest element.\")\nelse:\n    print(f\"The second largest element is: {second_largest}\")"],
+        "solution4":["# Class to find the second largest element in a list\nclass SecondLargestFinder:\n    def __init__(self, numbers):\n        self.numbers = numbers  # Initialize the list of numbers\n\n    # Method to find the second largest element\n    def find_second_largest(self):\n        if len(self.numbers) < 2:  # If there are fewer than 2 numbers, there can't be a second largest\n            return None\n        \n        # Initialize the largest and second largest to negative infinity\n        largest = second_largest = float('-inf')\n\n        # Loop through the list once to find the largest and second largest\n        for num in self.numbers:\n            if num > largest:\n                second_largest = largest  # Update second largest before largest\n                largest = num\n            elif num > second_largest and num != largest:\n                second_largest = num\n\n        # If second largest is still negative infinity, it means there was no valid second largest\n        if second_largest == float('-inf'):\n            return None  # No second largest element\n        return second_largest\n\n# Take input from the user for a list of numbers\nnumbers = list(map(int, input(\"Enter a list of numbers separated by spaces: \").split()))\n\n# Create an object of SecondLargestFinder class\nfinder = SecondLargestFinder(numbers)\n\n# Call the method and display the result\nsecond_largest = finder.find_second_largest()\n\nif second_largest is None:\n    print(\"There is no second largest element.\")\nelse:\n    print(f\"The second largest element is: {second_largest}\")"],
+        "description": "Find the second largest element in a list using a for loop.",
+        "example": ["Input: [7, 5, 8, 2, 10, 9]", "Input: [4, 4, 4, 4]"],
+        "expectedOutput": ["9", "None"]
+      },
+      {
+        "id": 6,
+        "title": "Check for Anagram",
+        "solution1":["str1 = input(\"Enter the first string: \")\nstr2 = input(\"Enter the second string: \")\n\nstr1 = str1.replace(\" \", \"\").lower()\nstr2 = str2.replace(\" \", \"\").lower()\n\nif sorted(str1) == sorted(str2):\n    print(\"The strings are anagrams.\")\nelse:\n    print(\"The strings are not anagrams.\")"],
+        "solution2":["def check_anagram(str1, str2):\n\n    str1 = str1.replace(\" \", \"\").lower()\n    str2 = str2.replace(\" \", \"\").lower()\n\n    \n    if sorted(str1) == sorted(str2):\n        return True\n    else:\n        return False\n\n\nstr1 = input(\"Enter the first string: \")\nstr2 = input(\"Enter the second string: \")\n\n\nif check_anagram(str1, str2):\n    print(\"The strings are anagrams.\")\nelse:\n    print(\"The strings are not anagrams.\")"],
+        "solution3":["from collections import Counter\n\n\nclass AnagramChecker:\n    def __init__(self, str1, str2):\n        # Initialize the strings\n        self.str1 = str1\n        self.str2 = str2\n\n    def check_anagram_sort(self):\n        str1 = self.str1.replace(\" \", \"\").lower()\n        str2 = self.str2.replace(\" \", \"\").lower()\n\n        \n        if sorted(str1) == sorted(str2):\n            return True\n        else:\n            return False\n\n   \n    def check_anagram_counter(self):\n        \n        str1 = self.str1.replace(\" \", \"\").lower()\n        str2 = self.str2.replace(\" \", \"\").lower()\n\n        \n        if Counter(str1) == Counter(str2):\n            return True\n        else:\n            return False\n\n\nstr1 = input(\"Enter the first string: \")\nstr2 = input(\"Enter the second string: \")\n\n\nchecker = AnagramChecker(str1, str2)\n\nif checker.check_anagram_sort():\n    print(\"The strings are anagrams (using sorting).\")\nelse:\n    print(\"The strings are not anagrams (using sorting).\")\n\nif checker.check_anagram_counter():\n    print(\"The strings are anagrams (using Counter).\")\nelse:\n    print(\"The strings are not anagrams (using Counter).\")"],
+        "solution4":["# Class to check if two strings are anagrams\nclass AnagramChecker:\n    def __init__(self, str1, str2):\n        self.str1 = str1\n        self.str2 = str2\n\n    # Method to check if the strings are anagrams using character counting (optimized approach)\n    def check_anagram(self):\n        # Remove spaces and convert to lowercase for case-insensitive comparison\n        str1 = self.str1.replace(\" \", \"\").lower()\n        str2 = self.str2.replace(\" \", \"\").lower()\n\n        # If lengths differ, they can't be anagrams\n        if len(str1) != len(str2):\n            return False\n\n        # Create a dictionary to count occurrences of each character in str1\n        char_count = {}\n\n        # Count characters in the first string\n        for char in str1:\n            if char in char_count:\n                char_count[char] += 1\n            else:\n                char_count[char] = 1\n\n        # Subtract counts based on the second string\n        for char in str2:\n            if char in char_count:\n                char_count[char] -= 1\n            else:\n                # If the character is not in the first string, they are not anagrams\n                return False\n\n        # If all counts are zero, the strings are anagrams\n        for count in char_count.values():\n            if count != 0:\n                return False\n\n        return True\n\n# Take input from the user for two strings\nstr1 = input(\"Enter the first string: \")\nstr2 = input(\"Enter the second string: \")\n\n# Create an object of the AnagramChecker class\nchecker = AnagramChecker(str1, str2)\n\n# Check if the strings are anagrams\nif checker.check_anagram():\n    print(\"The strings are anagrams.\")\nelse:\n    print(\"The strings are not anagrams.\")"],
+        "description": "Check if two input strings are anagrams.",
+        "example": ["Input: 'listen', 'silent'"],
+        "expectedOutput": "'listen' and 'silent' are anagrams."
+      },
+      {
+        "id": 7,
+        "title": "Count Vowels in a String",
+        "solution1":["input_string = input(\"Enter a string: \")\n\nvowels = \"aeiouAEIOU\"\n\nvowel_count = 0\n\nfor char in input_string:\n    if char in vowels:\n        vowel_count += 1\n\nprint(f\"The number of vowels in the string is: {vowel_count}\")"
+],
+        "solution2":["def count_vowels(input_string):\n    \n    vowels = \"aeiouAEIOU\"\n    \n    vowel_count = 0\n\n    for char in input_string:\n        if char in vowels:\n            vowel_count += 1\n    \n    return vowel_count\n\ninput_string = input(\"Enter a string: \")\n\nvowel_count = count_vowels(input_string)\n\nprint(f\"The number of vowels in the string is: {vowel_count}\")"],
+        "solution3":["# Class to count vowels in a string\nclass VowelCounter:\n    def __init__(self, input_string):\n        # Initialize with the string\n        self.input_string = input_string\n\n    # Method to count vowels in the string\n    def count_vowels(self):\n        # Define the vowels (both uppercase and lowercase)\n        vowels = \"aeiouAEIOU\"\n        \n        # Initialize the vowel count\n        vowel_count = 0\n        \n        # Iterate over each character in the string\n        for char in self.input_string:\n            if char in vowels:\n                vowel_count += 1\n        \n        return vowel_count\n\n# Take input from the user\ninput_string = input(\"Enter a string: \")\n\n# Create an object of the VowelCounter class\nvowel_counter = VowelCounter(input_string)\n\n# Call the count_vowels method to get the number of vowels\nvowel_count = vowel_counter.count_vowels()\n\n# Print the result\nprint(f\"The number of vowels in the string is: {vowel_count}\")"],
+        "solution4":["# Class to count vowels in a string\nclass VowelCounter:\n    def __init__(self, input_string):\n        # Initialize with the string\n        self.input_string = input_string\n        \n        # Define the vowels using a set for faster lookup\n        self.vowels = {'a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U'}\n\n    # Method to count vowels in the string\n    def count_vowels(self):\n        # Initialize the vowel count\n        vowel_count = 0\n        \n        # Iterate over each character in the string\n        for char in self.input_string:\n            if char in self.vowels:\n                vowel_count += 1\n        \n        return vowel_count\n\n# Take input from the user\ninput_string = input(\"Enter a string: \")\n\n# Create an object of the VowelCounter class\nvowel_counter = VowelCounter(input_string)\n\n# Call the count_vowels method to get the number of vowels\nvowel_count = vowel_counter.count_vowels()\n\n# Print the result\nprint(f\"The number of vowels in the string is: {vowel_count}\")"],
+        "description": "Count the number of vowels in a given string.",
+        "example": "Input: 'Python'",
+        "expectedOutput": "1 vowel ('o')"
+      },
+      {
+        "id": 8,
+        "title": "Sum of Digits",
+        "solution1":["number = int(input(\"Enter an integer: \"))\n\n# Convert the number to its absolute value\nnumber = abs(number)\n\n# Initialize the sum of digits\ndigit_sum = 0\n\n# Loop to extract and add each digit\nwhile number > 0:\n    digit = number % 10\n    digit_sum += digit\n    number = number // 10\n\n# Print the result\nprint(f\"The sum of the digits is: {digit_sum}\")"],
+        "solution2":["def sum_of_digits(n):\n\n    # Convert the number to its absolute value\n    n = abs(n)\n\n    # Initialize the sum of digits\n    digit_sum = 0\n\n    # Loop to extract and add each digit\n    while n > 0:\n        digit = n % 10\n        digit_sum += digit\n        n = n // 10\n\n    return digit_sum\n\n# Take input from the user\nnumber = int(input(\"Enter an integer: \"))\n\n# Call the function to calculate the sum of digits\nresult = sum_of_digits(number)\n\n# Print the result\nprint(f\"The sum of the digits is: {result}\")"],
+        "solution3":["# Class to sum the digits of an integer\nclass DigitSumCalculator:\n    def __init__(self, number):\n        # Initialize the object with the number\n        self.number = number\n    \n    # Method to calculate the sum of digits\n    def sum_of_digits(self):\n        # Take absolute value to handle negative numbers\n        n = abs(self.number)\n        \n        # Initialize the sum of digits\n        digit_sum = 0\n        \n        # Loop through each digit by extracting it from the number\n        while n > 0:\n            # Extract the last digit\n            digit = n % 10\n            \n            # Add the digit to the sum\n            digit_sum += digit\n            \n            # Remove the last digit\n            n = n // 10\n        \n        return digit_sum\n\n# Take input from the user\nnumber = int(input(\"Enter an integer: \"))\n\n# Create an object of the DigitSumCalculator class\ncalculator = DigitSumCalculator(number)\n\n# Call the method to get the sum of digits\nresult = calculator.sum_of_digits()\n\n# Print the result\nprint(f\"The sum of the digits is: {result}\")"],
+        "solution4":["# Class to sum the digits of an integer\nclass DigitSumCalculator:\n    def __init__(self, number):\n        # Initialize the object with the number\n        self.number = number\n    \n    # Method to calculate the sum of digits\n    def sum_of_digits(self):\n        # Take absolute value to handle negative numbers\n        n = abs(self.number)\n        \n        # Convert the number to a string and sum the digits\n        digit_sum = sum(int(digit) for digit in str(n))\n        \n        return digit_sum\n\n# Take input from the user\nnumber = int(input(\"Enter an integer: \"))\n\n# Create an object of the DigitSumCalculator class\ncalculator = DigitSumCalculator(number)\n\n# Call the method to get the sum of digits\nresult = calculator.sum_of_digits()\n\n# Print the result\nprint(f\"The sum of the digits is: {result}\")"],
+        "description": "Calculate the sum of the digits of a number.",
+        "example": "Input: 123",
+        "expectedOutput": "6"
+      },
+      {
+        "id": 9,
+        "title": "Fibonacci Sequence (Iterative)",
+        "solution1":["# Take input for the number of terms in the Fibonacci sequence\nn = int(input(\"Enter the number of terms in the Fibonacci sequence: \"))\n\n# Initialize the first two terms of the Fibonacci sequence\na, b = 0, 1\n\n# Print the Fibonacci sequence up to n terms\nprint(\"Fibonacci Sequence:\")\nfor i in range(n):\n    print(a, end=\" \")\n    # Update the values of a and b\n    a, b = b, a + b"],
+        "solution2":["# Function to generate Fibonacci sequence iteratively\ndef fibonacci_sequence(n):\n    # Initialize the first two terms of the Fibonacci sequence\n    a, b = 0, 1\n    sequence = []\n    \n    # Generate Fibonacci numbers up to n terms\n    for _ in range(n):\n        sequence.append(a)\n        a, b = b, a + b\n    \n    return sequence\n\n# Take input for the number of terms in the Fibonacci sequence\nn = int(input(\"Enter the number of terms in the Fibonacci sequence: \"))\n\n# Call the function to get the Fibonacci sequence\nresult = fibonacci_sequence(n)\n\n# Print the Fibonacci sequence\nprint(\"Fibonacci Sequence:\")\nprint(result)"],
+        "solution3":["# Class to generate Fibonacci sequence iteratively\nclass FibonacciSequence:\n    def __init__(self, n):\n        # Initialize with the number of terms in the Fibonacci sequence\n        self.n = n\n        self.sequence = []\n\n    def generate_sequence(self):\n        # Initialize the first two terms of the Fibonacci sequence\n        a, b = 0, 1\n        \n        # Generate Fibonacci numbers up to n terms\n        for _ in range(self.n):\n            self.sequence.append(a)\n            a, b = b, a + b\n\n    def get_sequence(self):\n        # Return the generated Fibonacci sequence\n        return self.sequence\n\n# Take input for the number of terms in the Fibonacci sequence\nn = int(input(\"Enter the number of terms in the Fibonacci sequence: \"))\n\n# Create an object of the FibonacciSequence class\nfib = FibonacciSequence(n)\n\n# Generate the Fibonacci sequence\nfib.generate_sequence()\n\n# Print the Fibonacci sequence\nprint(\"Fibonacci Sequence:\")\nprint(fib.get_sequence())"],
+        "solution4":["# Class to generate Fibonacci sequence iteratively with optimized space complexity\nclass FibonacciSequence:\n    def __init__(self, n):\n        # Initialize with the number of terms in the Fibonacci sequence\n        self.n = n\n\n    def generate_sequence(self):\n        # Initialize the first two terms of the Fibonacci sequence\n        a, b = 0, 1\n        \n        # Generate Fibonacci numbers up to n terms and print them\n        for _ in range(self.n):\n            print(a, end=\" \")\n            a, b = b, a + b\n\n# Take input for the number of terms in the Fibonacci sequence\nn = int(input(\"Enter the number of terms in the Fibonacci sequence: \"))\n\n# Create an object of the FibonacciSequence class\nfib = FibonacciSequence(n)\n\n# Generate the Fibonacci sequence\nprint(\"Fibonacci Sequence:\")\nfib.generate_sequence()"],
+        "description": "Print the first n numbers in the Fibonacci sequence using an iterative approach.",
+        "example": ["Input: n = 6", "Input: n = 1"],
+        "expectedOutput": ["0, 1, 1, 2, 3, 5", "0"]
+      },
+      {
+        "id": 10,
+        "title": "Remove Duplicates from a List",
+        "solution1":["# Taking user input\nuser_input = input(\"Enter a list of elements separated by space: \")\n\n# Convert the string input to a list of elements (assuming integers)\ninput_list = list(map(int, user_input.split()))\n\n# Initialize an empty list to store unique elements\nunique_list = []\n\n# Loop through the input list to remove duplicates\nfor item in input_list:\n    if item not in unique_list:  # If item is not already in unique_list\n        unique_list.append(item)  # Add it to unique_list\n\n# Print the result\nprint(\"List without duplicates:\", unique_list)"],
+        "solution2":["user_input = input(\"Enter a list of elements separated by space: \")\n\ninput_list = list(map(int, user_input.split()))\n\n# Remove duplicates by converting to a set\nunique_list = list(set(input_list))\n\n# Print the result\nprint(\"List without duplicates:\", unique_list)"],
+        "solution3":["# Function to remove duplicates from a list\n\ndef remove_duplicates(input_list):\n    # List to store unique elements\n    unique_list = []\n    \n    # Loop through the input list\n    for item in input_list:\n        if item not in unique_list:  # Check if the item is not already in unique_list\n            unique_list.append(item)  # Add the unique item to the list\n    \n    return unique_list\n\nuser_input = input(\"Enter a list of elements separated by space: \")\n\ninput_list = list(map(int, user_input.split()))\n\n# Call the function to remove duplicates\nresult = remove_duplicates(input_list)\n\n# Print the result\nprint(\"List without duplicates:\", result)"],
+        "solution4":["# Class to remove duplicates from a list\n\nclass RemoveDuplicates:\n    def __init__(self, input_list):\n        # Initialize the class with the input list\n        self.input_list = input_list\n\n    def remove_duplicates(self):\n        # List to store unique elements\n        unique_list = []\n        \n        # Loop through the input list\n        for item in self.input_list:\n            if item not in unique_list:  # Check if the item is not already in unique_list\n                unique_list.append(item)  # Add the unique item to the list\n        \n        return unique_list\n\nuser_input = input(\"Enter a list of elements separated by space: \")\n\ninput_list = list(map(int, user_input.split()))\n\n# Create an object of RemoveDuplicates class\nduplicate_remover = RemoveDuplicates(input_list)\n\n# Call the remove_duplicates method\nresult = duplicate_remover.remove_duplicates()\n\n# Print the result\nprint(\"List without duplicates:\", result)"],
+        "solution5":["# Class to remove duplicates from a list using a set\n\nclass RemoveDuplicates:\n    def __init__(self, input_list):\n        # Initialize the class with the input list\n        self.input_list = input_list\n\n    def remove_duplicates(self):\n        # Set to track the unique elements\n        seen = set()\n        unique_list = []\n        \n        # Loop through the input list\n        for item in self.input_list:\n            if item not in seen:  # If the item has not been seen before\n                unique_list.append(item)  # Add it to the unique list\n                seen.add(item)  # Mark it as seen by adding it to the set\n        \n        return unique_list\n\nuser_input = input(\"Enter a list of elements separated by space: \")\n\ninput_list = list(map(int, user_input.split()))\n\n# Create an object of RemoveDuplicates class\nduplicate_remover = RemoveDuplicates(input_list)\n\n# Call the remove_duplicates method\nresult = duplicate_remover.remove_duplicates()\n\n# Print the result\nprint(\"List without duplicates:\", result)"],
+        "description": "Remove duplicates from a list while maintaining original order.",
+        "example": ["Input: [1, 3, 2, 3, 4, 1, 5]", "Input: [4, 4, 4, 4]"],
+        "expectedOutput": ["[1, 3, 2, 4, 5]", "[4]"]
+      },
+      {
+        "id": 11,
+        "title": "Binary Search",
+        "solution1":["# Taking user input for the year\nyear = int(input(\"Enter a year: \"))\n\n# Check if the year is a leap year\nif (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):\n    print(f\"{year} is a Leap Year.\")\nelse:\n    print(f\"{year} is not a Leap Year.\")"],
+        "solution2":["# Function to check if a year is a leap year\ndef is_leap_year(year):\n    # Check if the year is a leap year\n    if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):\n        return True\n    else:\n        return False\n\n# Taking user input for the year\nyear = int(input(\"Enter a year: \"))\n\n# Call the function and display the result\nif is_leap_year(year):\n    print(f\"{year} is a Leap Year.\")\nelse:\n    print(f\"{year} is not a Leap Year.\")"],
+        "solution3":["# Class to check leap year\nclass LeapYearChecker:\n    def __init__(self, year):\n        # Initialize the year\n        self.year = year\n    \n    def is_leap_year(self):\n        # Check if the year is a leap year using the leap year logic\n        if (self.year % 4 == 0 and self.year % 100 != 0) or (self.year % 400 == 0):\n            return True\n        else:\n            return False\n\n# Taking user input for the year\nyear = int(input(\"Enter a year: \"))\n\n# Create an object of LeapYearChecker class\nchecker = LeapYearChecker(year)\n\n# Call the is_leap_year method and display the result\nif checker.is_leap_year():\n    print(f\"{year} is a Leap Year.\")\nelse:\n    print(f\"{year} is not a Leap Year.\")"],
+        "solution4":["# Class to check leap year\nclass LeapYearChecker:\n    def __init__(self, year):\n        # Initialize the year\n        self.year = year\n    \n    def is_leap_year(self):\n        # Check if the year is a leap year using the leap year logic\n        if (self.year % 4 == 0 and self.year % 100 != 0) or (self.year % 400 == 0):\n            return True\n        else:\n            return False\n\n# Taking user input for the year\nyear = int(input(\"Enter a year: \"))\n\n# Create an object of LeapYearChecker class\nchecker = LeapYearChecker(year)\n\n# Call the is_leap_year method and display the result\nif checker.is_leap_year():\n    print(f\"{year} is a Leap Year.\")\nelse:\n    print(f\"{year} is not a Leap Year.\")"
+],
+        "description": "Implement binary search for a sorted list.",
+        "example": "Input: [1, 3, 5, 7, 9], target = 5",
+        "expectedOutput": "Index 2"
+      },
+      {
+        "id": 12,
+        "title": "Bubble Sort",
+        "solution1":["# Taking user input for base and exponent\nbase = int(input(\"Enter the base: \"))\nexponent = int(input(\"Enter the exponent: \"))\n\n# Initializing result to 1\nresult = 1\n\n# Iteratively calculate the power\nfor _ in range(abs(exponent)):\n    result *= base\n\n# If the exponent is negative, take the reciprocal\nif exponent < 0:\n    result = 1 / result\n\n# Print the result\nprint(f\"{base} raised to the power of {exponent} is: {result}\")"],
+        "solution2":["# Function to calculate power\ndef calculate_power(base, exponent):\n    result = 1  # Initialize result to 1\n\n    # If exponent is positive, multiply base exponent times\n    for _ in range(abs(exponent)):\n        result *= base\n\n    # If exponent is negative, take reciprocal of the result\n    if exponent < 0:\n        result = 1 / result\n\n    return result\n\n# Taking user input for base and exponent\nbase = int(input(\"Enter the base: \"))\nexponent = int(input(\"Enter the exponent: \"))\n\n# Call the function and display the result\nresult = calculate_power(base, exponent)\nprint(f\"{base} raised to the power of {exponent} is: {result}\")"],
+        "solution3":["# Class to calculate power\nclass PowerCalculator:\n    def __init__(self, base, exponent):\n        self.base = base\n        self.exponent = exponent\n\n    def calculate_power(self):\n        result = 1  # Initialize result to 1\n\n        # If exponent is positive, multiply base exponent times\n        for _ in range(abs(self.exponent)):\n            result *= self.base\n\n        # If exponent is negative, take reciprocal of the result\n        if self.exponent < 0:\n            result = 1 / result\n\n        return result\n\n# Taking user input for base and exponent\nbase = int(input(\"Enter the base: \"))\nexponent = int(input(\"Enter the exponent: \"))\n\n# Create an object of PowerCalculator class\ncalculator = PowerCalculator(base, exponent)\n\n# Call the calculate_power method and display the result\nresult = calculator.calculate_power()\nprint(f\"{base} raised to the power of {exponent} is: {result}\")"],
+        "solution4":["# Class to calculate power using Exponentiation by Squaring\nclass PowerCalculator:\n    def __init__(self, base, exponent):\n        self.base = base\n        self.exponent = exponent\n\n    def calculate_power(self):\n        result = 1  # Initialize result to 1\n        base = self.base\n        exponent = self.exponent\n\n        # Exponentiation by Squaring algorithm\n        while exponent != 0:\n            # If exponent is odd, multiply the base with result\n            if exponent % 2 != 0:\n                result *= base\n            # Square the base and halve the exponent\n            base *= base\n            exponent //= 2  # Integer division by 2\n\n        # If exponent is negative, return the reciprocal\n        if self.exponent < 0:\n            result = 1 / result\n\n        return result\n\n# Taking user input for base and exponent\nbase = int(input(\"Enter the base: \"))\nexponent = int(input(\"Enter the exponent: \"))\n\n# Create an object of PowerCalculator class\ncalculator = PowerCalculator(base, exponent)\n\n# Call the calculate_power method and display the result\nresult = calculator.calculate_power()\nprint(f\"{base} raised to the power of {exponent} is: {result}\")"],
+        "description": "Sort a list of numbers using bubble sort algorithm.",
+        "example": "Input: [64, 34, 25, 12, 22, 11, 90]",
+        "expectedOutput": "[11, 12, 22, 25, 34, 64, 90]"
+      },
+      {
+        "id": 13,
+        "title": "Insertion Sort",
+        "solution1":["# Taking user input for the upper limit\nn = int(input(\"Enter the number up to which you want to generate even numbers: \"))\n\n# Initialize an empty list to store even numbers\neven_numbers = []\n\n# Loop through numbers from 0 to n (inclusive)\nfor i in range(n + 1):\n    if i % 2 == 0:  # Check if the number is even\n        even_numbers.append(i)\n\n# Print the list of even numbers\nprint(\"Even numbers up to\", n, \"are:\", even_numbers)"
+],
+        "solution2":["# Function to generate even numbers up to a given number\ndef generate_even_numbers(n):\n    even_numbers = []  # Initialize an empty list to store even numbers\n    \n    # Loop through numbers from 0 to n (inclusive)\n    for i in range(n + 1):\n        if i % 2 == 0:  # Check if the number is even\n            even_numbers.append(i)\n    \n    return even_numbers  # Return the list of even numbers\n\n# Taking user input for the upper limit\nn = int(input(\"Enter the number up to which you want to generate even numbers: \"))\n\n# Call the function and get the list of even numbers\neven_numbers = generate_even_numbers(n)\n\n# Print the list of even numbers\nprint(\"Even numbers up to\", n, \"are:\", even_numbers)"],
+        "solution3":["# Class to generate even numbers up to a given number\nclass EvenNumberGenerator:\n    def __init__(self, n):\n        self.n = n  # The upper limit for generating even numbers\n    \n    def generate_even_numbers(self):\n        even_numbers = []  # Initialize an empty list to store even numbers\n        \n        # Loop through numbers from 0 to n (inclusive)\n        for i in range(self.n + 1):\n            if i % 2 == 0:  # Check if the number is even\n                even_numbers.append(i)\n        \n        return even_numbers  # Return the list of even numbers\n\n# Taking user input for the upper limit\nn = int(input(\"Enter the number up to which you want to generate even numbers: \"))\n\n# Create an object of EvenNumberGenerator class\neven_number_generator = EvenNumberGenerator(n)\n\n# Call the method to get the list of even numbers\neven_numbers = even_number_generator.generate_even_numbers()\n\n# Print the list of even numbers\nprint(\"Even numbers up to\", n, \"are:\", even_numbers)"],
+        "solution4":["# Class to generate even numbers up to a given number\nclass EvenNumberGenerator:\n    def __init__(self, n):\n        self.n = n  # The upper limit for generating even numbers\n    \n    def generate_even_numbers(self):\n        even_numbers = []  # Initialize an empty list to store even numbers\n        \n        # Loop through even numbers from 0 to n (inclusive) by incrementing by 2\n        for i in range(0, self.n + 1, 2):\n            even_numbers.append(i)\n        \n        return even_numbers  # Return the list of even numbers\n\n# Taking user input for the upper limit\nn = int(input(\"Enter the number up to which you want to generate even numbers: \"))\n\n# Create an object of EvenNumberGenerator class\neven_number_generator = EvenNumberGenerator(n)\n\n# Call the method to get the list of even numbers\neven_numbers = even_number_generator.generate_even_numbers()\n\n# Print the list of even numbers\nprint(\"Even numbers up to\", n, \"are:\", even_numbers)"],
+        "description": "Sort a list using insertion sort.",
+        "example": "Input: [12, 11, 13, 5, 6]",
+        "expectedOutput": "[5, 6, 11, 12, 13]"
+      },
+      {
+        "id": 14,
+        "title": "Merge Two Sorted Lists",
+        "solution1":["# Input the sorted list and target element\nsorted_list = list(map(int, input(\"Enter a sorted list of numbers separated by spaces: \").split()))\ntarget = int(input(\"Enter the target element to search for: \"))\n\n# Initialize low and high pointers\nlow = 0\nhigh = len(sorted_list) - 1\nindex = -1  # Default index if target is not found\n\n# Perform binary search\nwhile low <= high:\n    mid = (low + high) // 2\n    if sorted_list[mid] == target:\n        index = mid  # Target found at mid\n        break\n    elif sorted_list[mid] < target:\n        low = mid + 1  # Target is in the right half\n    else:\n        high = mid - 1  # Target is in the left half\n\n# Output the result\nprint(f\"The index of the target element is: {index}\")"],
+        "solution2":["# Function to perform binary search\ndef binary_search(sorted_list, target):\n    low = 0\n    high = len(sorted_list) - 1\n    \n    # Perform binary search\n    while low <= high:\n        mid = (low + high) // 2\n        if sorted_list[mid] == target:\n            return mid  # Target found at mid\n        elif sorted_list[mid] < target:\n            low = mid + 1  # Target is in the right half\n        else:\n            high = mid - 1  # Target is in the left half\n    \n    return -1  # Return -1 if target is not found\n\n# Input the sorted list and target element\nsorted_list = list(map(int, input(\"Enter a sorted list of numbers separated by spaces: \").split()))\ntarget = int(input(\"Enter the target element to search for: \"))\n\n# Call the binary_search function and get the result\nindex = binary_search(sorted_list, target)\n\n# Output the result\nprint(f\"The index of the target element is: {index}\")"],
+        "solution3":["# Class to perform binary search\nclass BinarySearch:\n    def __init__(self, sorted_list):\n        self.sorted_list = sorted_list  # The sorted list where binary search will be performed\n\n    def search(self, target):\n        low = 0\n        high = len(self.sorted_list) - 1\n        \n        # Perform binary search\n        while low <= high:\n            mid = (low + high) // 2\n            if self.sorted_list[mid] == target:\n                return mid  # Target found at mid\n            elif self.sorted_list[mid] < target:\n                low = mid + 1  # Target is in the right half\n            else:\n                high = mid - 1  # Target is in the left half\n        \n        return -1  # Return -1 if target is not found\n\n# Taking user input for the sorted list and target element\nsorted_list = list(map(int, input(\"Enter a sorted list of numbers separated by spaces: \").split()))\ntarget = int(input(\"Enter the target element to search for: \"))\n\n# Create an instance of BinarySearch class\nbinary_search_instance = BinarySearch(sorted_list)\n\n# Call the search method on the instance and get the result\nindex = binary_search_instance.search(target)\n\n# Output the result\nprint(f\"The index of the target element is: {index}\")"],
+        "solution4":[],
+        "description": "Merge two sorted lists into one sorted list.",
+        "example": ["Input: [1, 3, 5], [2, 4, 6]"],
+        "expectedOutput": "[1, 2, 3, 4, 5, 6]"
+      },
+      {
+        "id": 15,
+        "title": "Find GCD",
+        "solution1":["# Taking input sentence from the user\nsentence = input(\"Enter a sentence: \")\n\n# Step 1: Split the sentence into words\nwords = sentence.split()\n\n# Step 2: Reverse the list of words\nwords.reverse()\n\n# Step 3: Join the reversed words into a sentence\nreversed_sentence = ' '.join(words)\n\n# Output the reversed sentence\nprint(\"Reversed sentence:\", reversed_sentence)"],
+        "solution2":["# Function to reverse the words in a sentence\ndef reverse_words(sentence):\n    # Split the sentence into words\n    words = sentence.split()\n    \n    # Reverse the list of words\n    words.reverse()\n    \n    # Join the reversed words back into a sentence\n    return ' '.join(words)\n\n# Taking input sentence from the user\nsentence = input(\"Enter a sentence: \")\n\n# Call the function and print the reversed sentence\nreversed_sentence = reverse_words(sentence)\nprint(\"Reversed sentence:\", reversed_sentence)"],
+        "solution3":["# Class to reverse words in a sentence\nclass SentenceReversal:\n    def __init__(self, sentence):\n        self.sentence = sentence  # Store the input sentence\n\n    def reverse_words(self):\n        # Split the sentence into words\n        words = self.sentence.split()\n        \n        # Reverse the list of words\n        words.reverse()\n        \n        # Join the reversed words into a sentence and return\n        return ' '.join(words)\n\n# Taking input sentence from the user\nsentence = input(\"Enter a sentence: \")\n\n# Create an instance of the SentenceReversal class\nsentence_reversal = SentenceReversal(sentence)\n\n# Call the reverse_words method on the instance and print the reversed sentence\nreversed_sentence = sentence_reversal.reverse_words()\nprint(\"Reversed sentence:\", reversed_sentence)"],
+        "solution4":["# Class to reverse words in a sentence\nclass SentenceReversal:\n    def __init__(self, sentence):\n        self.sentence = sentence  # Store the input sentence\n\n    def reverse_words(self):\n        # Split the sentence into words\n        words = self.sentence.split()\n        \n        # Reverse the list of words\n        words.reverse()\n        \n        # Join the reversed words into a sentence and return\n        return ' '.join(words)\n\n# Taking input sentence from the user\nsentence = input(\"Enter a sentence: \")\n\n# Create an instance of the SentenceReversal class\nsentence_reversal = SentenceReversal(sentence)\n\n# Call the reverse_words method on the instance and print the reversed sentence\nreversed_sentence = sentence_reversal.reverse_words()\nprint(\"Reversed sentence:\", reversed_sentence)"],
+        "description": "Calculate the greatest common divisor (GCD) of two numbers.",
+        "example": "Input: 56, 98",
+        "expectedOutput": "14"
+      },
+      {
+        "id": 16,
+        "title": "Transpose Matrix",
+        "solution1":["# Taking input from the user\na = int(input(\"Enter the first number: \"))\nb = int(input(\"Enter the second number: \"))\n\n# Applying Euclidean Algorithm to find GCD\nwhile b != 0:\n    a, b = b, a % b  # Repeatedly replace a with b and b with a % b\n\n# Output the result\nprint(\"The GCD is:\", a)"],
+        "solution2":["# Function to calculate GCD using Euclidean Algorithm\ndef gcd(a, b):\n    while b != 0:\n        a, b = b, a % b  # Repeatedly replace a with b, and b with a % b\n    return a\n\n# Taking input from the user\na = int(input(\"Enter the first number: \"))\nb = int(input(\"Enter the second number: \"))\n\n# Call the function to calculate the GCD\nresult = gcd(a, b)\n\n# Output the result\nprint(\"The GCD is:\", result)"],
+        "solution3":["# Class to calculate GCD using Euclidean Algorithm\nclass GCDCalculator:\n    def __init__(self, a, b):\n        self.a = a  # First number\n        self.b = b  # Second number\n\n    def calculate_gcd(self):\n        # Applying Euclidean Algorithm to find GCD\n        while self.b != 0:\n            self.a, self.b = self.b, self.a % self.b  # Repeatedly replace a with b and b with a % b\n        return self.a\n\n# Taking input from the user\na = int(input(\"Enter the first number: \"))\nb = int(input(\"Enter the second number: \"))\n\n# Creating an instance of the GCDCalculator class\ngcd_calculator = GCDCalculator(a, b)\n\n# Call the method to calculate the GCD and print the result\nresult = gcd_calculator.calculate_gcd()\nprint(\"The GCD is:\", result)"],
+        "solution4":["# Class to calculate GCD using the Euclidean Algorithm\nclass GCDCalculator:\n    def __init__(self, a, b):\n        self.a = a  # First number\n        self.b = b  # Second number\n\n    def calculate_gcd(self):\n        # Efficient iterative implementation of the Euclidean algorithm\n        while self.b:\n            self.a, self.b = self.b, self.a % self.b  # Replace a with b, and b with a % b\n        return self.a\n\n# Taking input from the user\na = int(input(\"Enter the first number: \"))\nb = int(input(\"Enter the second number: \"))\n\n# Creating an instance of the GCDCalculator class\ngcd_calculator = GCDCalculator(a, b)\n\n# Call the method to calculate the GCD and print the result\nresult = gcd_calculator.calculate_gcd()\nprint(\"The GCD is:\", result)"],
+        "description": "Find the transpose of a matrix.",
+        "example": "Input: [[1, 2], [3, 4]]",
+        "expectedOutput": "[[1, 3], [2, 4]]"
+      },
+      {
+        "id": 17,
+        "title": "Count Words in a Sentence",
+        "solution1":["# Taking input from the user\ndecimal_number = int(input(\"Enter a decimal number: \"))\n\n# Initialize an empty string to hold the binary representation\nbinary_representation = \"\"\n\n# Handle the special case where the input is 0\nif decimal_number == 0:\n    binary_representation = \"0\"\n\n# Convert the decimal number to binary\nwhile decimal_number > 0:\n    remainder = decimal_number % 2  # Find the remainder when divided by 2\n    binary_representation = str(remainder) + binary_representation  # Prepend the remainder to the binary string\n    decimal_number = decimal_number // 2  # Divide the number by 2 (integer division)\n\n# Output the binary representation\nprint(\"Binary representation:\", binary_representation)"],
+        "solution2":["# Function to convert decimal to binary\ndef decimal_to_binary(decimal_number):\n    # Initialize an empty string to hold the binary representation\n    binary_representation = \"\"\n\n    # Handle the special case where the input is 0\n    if decimal_number == 0:\n        return \"0\"\n\n    # Convert the decimal number to binary\n    while decimal_number > 0:\n        remainder = decimal_number % 2  # Find the remainder when divided by 2\n        binary_representation = str(remainder) + binary_representation  # Prepend the remainder to the binary string\n        decimal_number = decimal_number // 2  # Divide the number by 2 (integer division)\n\n    return binary_representation\n\n# Taking input from the user\ndecimal_number = int(input(\"Enter a decimal number: \"))\n\n# Call the function to convert the decimal number to binary and print the result\nbinary_result = decimal_to_binary(decimal_number)\nprint(\"Binary representation:\", binary_result)"],
+        "solution3":["# Class to convert Decimal to Binary\nclass DecimalToBinaryConverter:\n    def __init__(self, decimal_number):\n        self.decimal_number = decimal_number  # Initialize with a decimal number\n\n    def convert(self):\n        # Initialize an empty string to hold the binary representation\n        binary_representation = \"\"\n\n        # Handle the special case where the input is 0\n        if self.decimal_number == 0:\n            return \"0\"\n\n        # Convert the decimal number to binary\n        while self.decimal_number > 0:\n            remainder = self.decimal_number % 2  # Find the remainder when divided by 2\n            binary_representation = str(remainder) + binary_representation  # Prepend the remainder to the binary string\n            self.decimal_number = self.decimal_number // 2  # Divide the number by 2 (integer division)\n\n        return binary_representation\n\n# Taking input from the user\ndecimal_number = int(input(\"Enter a decimal number: \"))\n\n# Creating an instance of DecimalToBinaryConverter class\nconverter = DecimalToBinaryConverter(decimal_number)\n\n# Calling the convert method to convert decimal to binary and printing the result\nbinary_result = converter.convert()\nprint(\"Binary representation:\", binary_result)"],
+        "solution4":["# Class to convert Decimal to Binary using better performance optimizations\nclass DecimalToBinaryConverter:\n    def __init__(self, decimal_number):\n        self.decimal_number = decimal_number  # Initialize with a decimal number\n\n    def convert(self):\n        # Initialize an empty list to collect the binary digits\n        binary_digits = []\n\n        # Handle the special case where the input is 0\n        if self.decimal_number == 0:\n            return \"0\"\n\n        # Convert the decimal number to binary\n        while self.decimal_number > 0:\n            remainder = self.decimal_number & 1  # Get the least significant bit (remainder of division by 2)\n            binary_digits.append(str(remainder))  # Append the bit to the list\n            self.decimal_number >>= 1  # Right shift the number by 1 (equivalent to dividing by 2)\n\n        # Reverse the list of digits to get the correct binary order and join them into a string\n        return ''.join(binary_digits[::-1])  # Reverse the list and join it into a string\n\n# Taking input from the user\ndecimal_number = int(input(\"Enter a decimal number: \"))\n\n# Creating an instance of DecimalToBinaryConverter class\nconverter = DecimalToBinaryConverter(decimal_number)\n\n# Calling the convert method to convert decimal to binary and printing the result\nbinary_result = converter.convert()\nprint(\"Binary representation:\", binary_result)"],
+        "description": "Count the number of words in a given sentence.",
+        "example": "Input: 'Hello world'",
+        "expectedOutput": "2 words"
+      },
+      {
+        "id": 18,
+        "title": "Find Missing Number",
+        "solution1":["# Recursive function to calculate factorial\ndef factorial(n):\n    if n == 0 or n == 1:\n        return 1\n    else:\n        return n * factorial(n - 1)\n\n# Taking input from the user\nnum = int(input(\"Enter a number: \"))\n\n# Calculating the factorial\nresult = factorial(num)\n\n# Printing the result\nprint(f\"The factorial of {num} is {result}\")"],
+        "solution2":["# Recursive function to calculate factorial\ndef factorial(n):\n    # Base case: factorial of 0 or 1 is 1\n    if n == 0 or n == 1:\n        return 1\n    # Recursive case: n * factorial of n-1\n    else:\n        return n * factorial(n - 1)\n\n# Taking input from the user\nnum = int(input(\"Enter a number: \"))\n\n# Calculating the factorial using the recursive function\nresult = factorial(num)\n\n# Printing the result\nprint(f\"The factorial of {num} is {result}\")"],
+        "solution3":["class FactorialCalculator:\n    def __init__(self, number):\n        self.number = number  # Initialize with the number for which factorial is to be calculated\n\n    def calculate_factorial(self, n=None):\n        # If n is not provided, use the number passed during object initialization\n        if n is None:\n            n = self.number\n        \n        # Base case: factorial of 0 or 1 is 1\n        if n == 0 or n == 1:\n            return 1\n        \n        # Recursive case: n * factorial of n-1\n        return n * self.calculate_factorial(n - 1)\n\n# Taking input from the user\nnum = int(input(\"Enter a number: \"))\n\n# Creating an instance of FactorialCalculator class\nfactorial_calculator = FactorialCalculator(num)\n\n# Calling the method to calculate the factorial and printing the result\nresult = factorial_calculator.calculate_factorial()\nprint(f\"The factorial of {num} is {result}\")"],
+        "solution4":["class FactorialCalculator:\n    def __init__(self, number):\n        self.number = number  # Initialize with the number for which factorial is to be calculated\n\n    def calculate_factorial(self):\n        # Base case: factorial of 0 or 1 is 1\n        if self.number == 0 or self.number == 1:\n            return 1\n\n        # Iterative case: Calculate factorial using a loop\n        result = 1\n        for i in range(2, self.number + 1):\n            result *= i\n        return result\n\n# Taking input from the user\nnum = int(input(\"Enter a number: \"))\n\n# Creating an instance of FactorialCalculator class\nfactorial_calculator = FactorialCalculator(num)\n\n# Calling the method to calculate the factorial and printing the result\nresult = factorial_calculator.calculate_factorial()\nprint(f\"The factorial of {num} is {result}\")"],
+        "description": "Find the missing number in a sequence from 1 to n.",
+        "example": "Input: [1, 2, 4, 5, 6]",
+        "expectedOutput": "3"
+      },
+      {
+        "id": 19,
+        "title": "Calculate Power",
+        "solution1":["# Taking input from the user\nnumbers = list(map(int, input(\"Enter a list of numbers separated by space: \").split()))\n\n# Initializing the largest element with the first element of the list\nlargest = numbers[0]\n\n# Using a for loop to iterate through the list\nfor num in numbers:\n    if num > largest:\n        largest = num  # Update largest if the current number is larger\n\n# Printing the largest number\nprint(f\"The largest number in the list is {largest}\")"],
+        "solution2":["# Function to find the largest element in a list\ndef find_largest(numbers):\n    # Initialize the largest element with the first element of the list\n    largest = numbers[0]\n\n    # Use a for loop to iterate through the list\n    for num in numbers:\n        if num > largest:\n            largest = num  # Update largest if the current number is larger\n\n    return largest\n\n# Taking input from the user\nnumbers = list(map(int, input(\"Enter a list of numbers separated by space: \").split()))\n\n# Calling the function to find the largest number\nlargest_number = find_largest(numbers)\n\n# Printing the largest number\nprint(f\"The largest number in the list is {largest_number}\")"],
+        "solution3":["# Class definition for finding the largest element in a list\nclass LargestElementFinder:\n    def __init__(self, numbers):\n        self.numbers = numbers  # Store the list of numbers\n\n    def find_largest(self):\n        # Initialize the largest element with the first element of the list\n        largest = self.numbers[0]\n\n        # Use a for loop to iterate through the list and find the largest element\n        for num in self.numbers:\n            if num > largest:\n                largest = num  # Update the largest element if a larger number is found\n\n        return largest\n\n# Taking input from the user\nnumbers = list(map(int, input(\"Enter a list of numbers separated by space: \").split()))\n\n# Creating an instance of the LargestElementFinder class\nfinder = LargestElementFinder(numbers)\n\n# Calling the method to find the largest number\nlargest_number = finder.find_largest()\n\n# Printing the result\nprint(f\"The largest number in the list is {largest_number}\")"],
+        "solution4":["# Class definition for finding the largest element in a list\nclass LargestElementFinder:\n    def __init__(self, numbers):\n        self.numbers = numbers  # Store the list of numbers\n\n    def find_largest(self):\n        if not self.numbers:  # Return None if list is empty\n            return None\n        \n        largest = self.numbers[0]  # Assume the first number is the largest\n        \n        # Iterate over the list to find the largest number\n        for num in self.numbers:\n            if num > largest:\n                largest = num\n        \n        return largest\n\n# Taking input from the user\nnumbers = list(map(int, input(\"Enter a list of numbers separated by space: \").split()))\n\n# Creating an instance of the LargestElementFinder class\nfinder = LargestElementFinder(numbers)\n\n# Calling the method to find the largest number\nlargest_number = finder.find_largest()\n\nif largest_number is not None:\n    print(f\"The largest number in the list is {largest_number}\")\nelse:\n    print(\"The list is empty.\")"],
+        "description": "Calculate the power of a number using recursion.",
+        "example": "Input: base=2, exponent=3",
+        "expectedOutput": "8"
+      },
+      {
+        "id": 20,
+        "title": "Validate Email",
+        "solution1":["# Taking input from the user\ninput_string = input(\"Enter a string: \")\n\n# Dictionary to store the count of each character\nchar_count = {}\n\n# Iterate over each character in the string\nfor char in input_string:\n    if char in char_count:\n        char_count[char] += 1  # Increment count if the character is already in the dictionary\n    else:\n        char_count[char] = 1  # Initialize count to 1 if the character is encountered for the first time\n\n# Printing the occurrences of each character\nfor char, count in char_count.items():\n    print(f\"Character '{char}' appears {count} times.\")"],
+        "solution2":["# Function to count occurrences of each character in a string\ndef count_characters(input_string):\n    # Dictionary to store the count of each character\n    char_count = {}\n\n    # Iterate over each character in the string\n    for char in input_string:\n        if char in char_count:\n            char_count[char] += 1  # Increment count if the character is already in the dictionary\n        else:\n            char_count[char] = 1  # Initialize count to 1 if the character is encountered for the first time\n\n    return char_count\n\n# Taking input from the user\ninput_string = input(\"Enter a string: \")\n\n# Calling the function to get character counts\nchar_count = count_characters(input_string)\n\n# Printing the occurrences of each character\nfor char, count in char_count.items():\n    print(f\"Character '{char}' appears {count} times.\")"],
+        "solution3":["# Class to count character occurrences in a string\nclass CharacterCounter:\n    def __init__(self, input_string):\n        self.input_string = input_string  # Store the input string\n\n    def count_characters(self):\n        # Dictionary to store the count of each character\n        char_count = {}\n\n        # Iterate over each character in the string\n        for char in self.input_string:\n            if char in char_count:\n                char_count[char] += 1  # Increment count if the character is already in the dictionary\n            else:\n                char_count[char] = 1  # Initialize count to 1 if the character is encountered for the first time\n\n        return char_count\n\n# Taking input from the user\ninput_string = input(\"Enter a string: \")\n\n# Creating an instance of the CharacterCounter class\ncounter = CharacterCounter(input_string)\n\n# Calling the method to count characters and get the result\nchar_count = counter.count_characters()\n\n# Printing the occurrences of each character\nfor char, count in char_count.items():\n    print(f\"Character '{char}' appears {count} times.\")"],
+        "solution4":["# Class to count character occurrences in a string\nclass CharacterCounter:\n    def __init__(self, input_string):\n        self.input_string = input_string  # Store the input string\n\n    def count_characters(self):\n        # Dictionary to store the count of each character\n        char_count = {}\n\n        # Iterate over each character in the string and update its count\n        for char in self.input_string:\n            # The dictionary operation is O(1) on average\n            char_count[char] = char_count.get(char, 0) + 1  # Increment the count\n\n        return char_count\n\n# Taking input from the user\ninput_string = input(\"Enter a string: \")\n\n# Creating an instance of the CharacterCounter class\ncounter = CharacterCounter(input_string)\n\n# Calling the method to count characters and get the result\nchar_count = counter.count_characters()\n\n# Printing the occurrences of each character\nfor char, count in char_count.items():\n    print(f\"Character '{char}' appears {count} times.\")"],
+        "description": "Check if a string is a valid email address.",
+        "example": "Input: 'example@domain.com'",
+        "expectedOutput": "Valid email"
+      },
+      {
+        "id": 21,
+        "title": "Convert Decimal to Binary",
+        "solution1":["# Taking two lists as input from the user\nlist1 = list(map(int, input(\"Enter the first list (space-separated integers): \").split()))\nlist2 = list(map(int, input(\"Enter the second list (space-separated integers): \").split()))\n\n# List to store the intersection\nintersection = []\n\n# Iterate through the first list\nfor item in list1:\n    # If the item is in the second list and not already in the intersection list, add it\n    if item in list2 and item not in intersection:\n        intersection.append(item)\n\n# Print the result\nprint(\"Intersection of the two lists:\", intersection)"],
+        "solution2":["# Function to find the intersection of two lists\ndef find_intersection(list1, list2):\n    intersection = []  # List to store the intersection\n\n    # Iterate through the first list\n    for item in list1:\n        # If the item is in the second list and not already in the intersection list, add it\n        if item in list2 and item not in intersection:\n            intersection.append(item)\n\n    return intersection\n\n# Taking two lists as input from the user\nlist1 = list(map(int, input(\"Enter the first list (space-separated integers): \").split()))\nlist2 = list(map(int, input(\"Enter the second list (space-separated integers): \").split()))\n\n# Calling the function to find the intersection\nintersection_result = find_intersection(list1, list2)\n\n# Printing the result\nprint(\"Intersection of the two lists:\", intersection_result)"],
+        "solution3":["# Class to find the intersection of two lists\nclass ListIntersection:\n    def __init__(self, list1, list2):\n        self.list1 = list1  # Store the first list\n        self.list2 = list2  # Store the second list\n\n    def find_intersection(self):\n        intersection = []  # List to store the intersection\n\n        # Iterate through the first list\n        for item in self.list1:\n            # If the item is in the second list and not already in the intersection list, add it\n            if item in self.list2 and item not in intersection:\n                intersection.append(item)\n\n        return intersection\n\n# Taking input from the user for the two lists\nlist1 = list(map(int, input(\"Enter the first list (space-separated integers): \").split()))\nlist2 = list(map(int, input(\"Enter the second list (space-separated integers): \").split()))\n\n# Creating an instance of the ListIntersection class\nlist_intersection = ListIntersection(list1, list2)\n\n# Calling the method to find the intersection\nintersection_result = list_intersection.find_intersection()\n\n# Printing the result\nprint(\"Intersection of the two lists:\", intersection_result)"],
+        "solution4":["# Class to find the intersection of two lists using sets for better performance\nclass ListIntersection:\n    def __init__(self, list1, list2):\n        self.list1 = list1  # Store the first list\n        self.list2 = list2  # Store the second list\n\n    def find_intersection(self):\n        # Convert lists to sets to allow O(1) average time complexity for lookups\n        set1 = set(self.list1)\n        set2 = set(self.list2)\n\n        # Find the intersection using the & operator (which is O(min(n, m)))\n        intersection = list(set1 & set2)\n\n        return intersection\n\n# Taking input from the user for the two lists\nlist1 = list(map(int, input(\"Enter the first list (space-separated integers): \").split()))\nlist2 = list(map(int, input(\"Enter the second list (space-separated integers): \").split()))\n\n# Creating an instance of the ListIntersection class\nlist_intersection = ListIntersection(list1, list2)\n\n# Calling the method to find the intersection\nintersection_result = list_intersection.find_intersection()\n\n# Printing the result\nprint(\"Intersection of the two lists:\", intersection_result)"],
+        "description": "Convert a given decimal number to binary.",
+        "example": "Input: 10",
+        "expectedOutput": "1010"
+      },
+      {
+        "id": 22,
+        "title": "Remove Element from List",
+        "solution1":["# Taking input from the user\ninput_string = input(\"Enter a string: \")\n\n# Variable to store the string without whitespaces\nresult = \"\"\n\n# Iterate through the string\nfor char in input_string:\n    # If the character is not a whitespace, add it to the result\n    if char != \" \":\n        result += char\n\n# Print the result\nprint(\"String without whitespaces:\", result)"],
+        "solution2":["# Function to remove all whitespace from a string\n\ndef remove_whitespace(input_string):\n    result = \"\"  # Initialize an empty string to store the result\n\n    # Iterate through the string\n    for char in input_string:\n        # If the character is not a whitespace, add it to the result\n        if char != \" \":\n            result += char\n\n    return result\n\n# Taking input from the user\ninput_string = input(\"Enter a string: \")\n\n# Calling the function to remove whitespace\noutput_string = remove_whitespace(input_string)\n\n# Printing the result\nprint(\"String without whitespaces:\", output_string)"],
+        "solution3":["# Class to remove all whitespaces from a string\n\nclass StringManipulator:\n    def __init__(self, input_string):\n        self.input_string = input_string  # Store the input string\n\n    def remove_whitespace(self):\n        result = \"\"  # Initialize an empty string to store the result\n\n        # Iterate through the string\n        for char in self.input_string:\n            # If the character is not a whitespace, add it to the result\n            if char != \" \":\n                result += char\n\n        return result\n\n# Taking input from the user\ninput_string = input(\"Enter a string: \")\n\n# Creating an instance of the StringManipulator class\nstring_manipulator = StringManipulator(input_string)\n\n# Calling the method to remove whitespace\noutput_string = string_manipulator.remove_whitespace()\n\n# Printing the result\nprint(\"String without whitespaces:\", output_string)"],
+        "solution4":["# Class to remove all whitespaces from a string using a list for optimization\n\nclass StringManipulator:\n    def __init__(self, input_string):\n        self.input_string = input_string  # Store the input string\n\n    def remove_whitespace(self):\n        result = []  # Use a list to accumulate characters\n\n        # Iterate through the string\n        for char in self.input_string:\n            # If the character is not a whitespace, add it to the result list\n            if char != \" \":\n                result.append(char)\n\n        # Join the list into a string and return it\n        return ''.join(result)\n\n# Taking input from the user\ninput_string = input(\"Enter a string: \")\n\n# Creating an instance of the StringManipulator class\nstring_manipulator = StringManipulator(input_string)\n\n# Calling the method to remove whitespace\noutput_string = string_manipulator.remove_whitespace()\n\n# Printing the result\nprint(\"String without whitespaces:\", output_string)"],
+        "description": "Remove a specific element from a list.",
+        "example": "Input: [1, 2, 3, 4], element = 3",
+        "expectedOutput": "[1, 2, 4]"
+      },
+      {
+        "id": 23,
+        "title": "Check Armstrong Number",
+        "solution1":["# Taking input from the user\nnumbers = list(map(int, input(\"Enter a list of numbers separated by spaces: \").split()))\n\n# Initialize the sum and the index for recursion simulation\nsum_of_numbers = 0\nindex = 0\n\n# Recursion simulation using a while loop\nwhile index < len(numbers):\n    sum_of_numbers += numbers[index]\n    index += 1  # Move to the next element (simulating recursion depth)\n\n# Print the result\nprint(\"Sum of the list of numbers:\", sum_of_numbers)"],
+        "solution2":["# Function to calculate sum using recursion\n\ndef calculate_sum(numbers, index=0):\n    # Base case: if index is equal to the length of the list, return 0\n    if index == len(numbers):\n        return 0\n    # Recursive case: add the current element to the result of the recursive call for the next index\n    return numbers[index] + calculate_sum(numbers, index + 1)\n\n# Taking input from the user\nnumbers = list(map(int, input(\"Enter a list of numbers separated by spaces: \").split()))\n\n# Calling the function to calculate the sum\nsum_of_numbers = calculate_sum(numbers)\n\n# Printing the result\nprint(\"Sum of the list of numbers:\", sum_of_numbers)"],
+        "solution3":["# Class to calculate the sum of a list using recursion\n\nclass SumCalculator:\n    def __init__(self, numbers):\n        self.numbers = numbers  # Initialize with the list of numbers\n\n    def calculate_sum(self, index=0):\n        # Base case: if index is equal to the length of the list, return 0\n        if index == len(self.numbers):\n            return 0\n        # Recursive case: add the current element to the result of the recursive call for the next index\n        return self.numbers[index] + self.calculate_sum(index + 1)\n\n# Taking input from the user\nnumbers = list(map(int, input(\"Enter a list of numbers separated by spaces: \").split()))\n\n# Creating an instance of the SumCalculator class\nsum_calculator = SumCalculator(numbers)\n\n# Calling the calculate_sum method to calculate the sum\nsum_of_numbers = sum_calculator.calculate_sum()\n\n# Printing the result\nprint(\"Sum of the list of numbers:\", sum_of_numbers)"],
+        "solution4":["# Class to calculate the sum of a list of numbers using an iterative approach\n\nclass SumCalculator:\n    def __init__(self, numbers):\n        self.numbers = numbers  # Initialize with the list of numbers\n\n    def calculate_sum(self):\n        total_sum = 0  # Initialize the sum to 0\n        for num in self.numbers:  # Iterate through the list of numbers\n            total_sum += num  # Add each number to the total sum\n        return total_sum  # Return the total sum\n\n# Taking input from the user\nnumbers = list(map(int, input(\"Enter a list of numbers separated by spaces: \").split()))\n\n# Creating an instance of the SumCalculator class\nsum_calculator = SumCalculator(numbers)\n\n# Calling the calculate_sum method to calculate the sum\nsum_of_numbers = sum_calculator.calculate_sum()\n\n# Printing the result\nprint(\"Sum of the list of numbers:\", sum_of_numbers)"
+],
+        "description": "Determine if a number is an Armstrong number.",
+        "example": "Input: 153",
+        "expectedOutput": "True"
+      },
+      {
+        "id": 24,
+        "title": "Generate Multiplication Table",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Generate a multiplication table for a given number.",
+        "example": "Input: 5",
+        "expectedOutput": "5 x 1 = 5, ..., 5 x 10 = 50"
+      },
+      {
+        "id": 25,
+        "title": "Sort Dictionary by Value",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Sort a dictionary by its values.",
+        "example": "Input: {'a': 3, 'b': 1, 'c': 2}",
+        "expectedOutput": "{'b': 1, 'c': 2, 'a': 3}"
+      },
+      {
+        "id": 26,
+        "title": "Sum of Squares",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Find the sum of squares of the first n natural numbers.",
+        "example": "Input: 3",
+        "expectedOutput": "14"
+      },
+      {
+        "id": 27,
+        "title": "Reverse a Number",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Reverse the digits of an integer.",
+        "example": "Input: 12345",
+        "expectedOutput": "54321"
+      },
+      {
+        "id": 28,
+        "title": "Find LCM",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Find the least common multiple of two numbers.",
+        "example": "Input: 12, 15",
+        "expectedOutput": "60"
+      },
+      {
+        "id": 29,
+        "title": "Check Perfect Number",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Check if a number is a perfect number.",
+        "example": "Input: 28",
+        "expectedOutput": "True"
+      },
+      {
+        "id": 30,
+        "title": "Find Substring",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Check if a substring exists in a given string.",
+        "example": "Input: 'hello world', 'world'",
+        "expectedOutput": "True"
+      },
+      {
+        "id": 31,
+        "title": "Simple Calculator",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Implement a simple calculator with basic operations.",
+        "example": "Input: 5 + 3",
+        "expectedOutput": "8"
+      },
+      {
+        "id": 32,
+        "title": "Flatten Nested List",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Flatten a nested list into a single list.",
+        "example": "Input: [1, [2, 3], [4, [5]]]",
+        "expectedOutput": "[1, 2, 3, 4, 5]"
+      },
+      {
+        "id": 33,
+        "title": "Check Leap Year",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Determine if a year is a leap year.",
+        "example": "Input: 2020",
+        "expectedOutput": "True"
+      },
+      {
+        "id": 34,
+        "title": "Find Median",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Find the median of a list of numbers.",
+        "example": "Input: [1, 3, 2, 4]",
+        "expectedOutput": "2.5"
+      },
+      {
+        "id": 35,
+        "title": "Convert Celsius to Fahrenheit",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Convert a temperature from Celsius to Fahrenheit.",
+        "example": "Input: 0°C",
+        "expectedOutput": "32°F"
+      },
+      {
+        "id": 36,
+        "title": "Check Subset",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Check if one list is a subset of another.",
+        "example": "Input: [1, 2], [1, 2, 3]",
+        "expectedOutput": "True"
+      },
+      {
+        "id": 37,
+        "title": "Find Intersection of Two Lists",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Find common elements between two lists.",
+        "example": "Input: [1, 2, 3], [2, 3, 4]",
+        "expectedOutput": "[2, 3]"
+      },
+      {
+        "id": 38,
+        "title": "Merge Two Dictionaries",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Merge two dictionaries into one.",
+        "example": "Input: {'a': 1}, {'b': 2}",
+        "expectedOutput": "{'a': 1, 'b': 2}"
+      },
+      {
+        "id": 39,
+        "title": "Generate All Subsets",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Generate all subsets of a given set.",
+        "example": "Input: [1, 2]",
+        "expectedOutput": "[[], [1], [2], [1, 2]]"
+      },
+      {
+        "id": 40,
+        "title": "Count Occurrences",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Count the number of occurrences of each element in a list.",
+        "example": "Input: [1, 2, 2, 3, 3, 3]",
+        "expectedOutput": "{1: 1, 2: 2, 3: 3}"
+      },
+      {
+        "id": 41,
+        "title": "Rotate List",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Rotate a list n times to the right.",
+        "example": "Input: [1, 2, 3, 4], n=2",
+        "expectedOutput": "[3, 4, 1, 2]"
+      },
+      {
+        "id": 42,
+        "title": "Check Palindrome Number",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Determine if a number is a palindrome.",
+        "example": "Input: 121",
+        "expectedOutput": "True"
+      },
+      {
+        "id": 43,
+        "title": "Generate Pascal's Triangle",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Generate the first n rows of Pascal's Triangle.",
+        "example": "Input: n=5",
+        "expectedOutput": "[[1], [1, 1], [1, 2, 1], [1, 3, 3, 1], [1, 4, 6, 4, 1]]"
+      },
+      {
+        "id": 44,
+        "title": "Find Maximum Subarray Sum",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Find the maximum sum of a contiguous subarray.",
+        "example": "Input: [-2, 1, -3, 4, -1, 2, 1, -5, 4]",
+        "expectedOutput": "6"
+      },
+      {
+        "id": 45,
+        "title": "Calculate Compound Interest",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Calculate compound interest for a given principal, rate, and time.",
+        "example": "Input: P=1000, R=5%, T=2",
+        "expectedOutput": "1102.5"
+      },
+      {
+        "id": 46,
+        "title": "Convert Binary to Decimal",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Convert a binary number to decimal.",
+        "example": "Input: 1010",
+        "expectedOutput": "10"
+      },
+      {
+        "id": 47,
+        "title": "Group Anagrams",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Group anagrams from a list of strings.",
+        "example": "Input: ['eat', 'tea', 'tan', 'ate', 'nat', 'bat']",
+        "expectedOutput": "[['eat', 'tea', 'ate'], ['tan', 'nat'], ['bat']]"
+      },
+      {
+        "id": 48,
+        "title": "Find Majority Element",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Find the majority element in a list (if any).",
+        "example": "Input: [3, 3, 4, 2, 4, 4, 2, 4, 4]",
+        "expectedOutput": "4"
+      },
+      {
+        "id": 49,
+        "title": "Find Duplicates in List",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Identify duplicate elements in a list.",
+        "example": "Input: [1, 2, 2, 3, 4, 4, 5]",
+        "expectedOutput": "[2, 4]"
+      },
+      {
+        "id": 50,
+        "title": "Find First Non-Repeating Character",
+        "solution1":[],
+        "solution2":[],
+        "solution3":[],
+        "solution4":[],
+        "description": "Find the first non-repeating character in a string.",
+        "example": "Input: 'swiss'",
+        "expectedOutput": "'w'"
+      }
+    ]
+  }
+  

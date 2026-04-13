@@ -1,0 +1,83 @@
+{
+  
+  "megamenudata": [
+    {
+      "id": 1,
+      "language": "HTML",
+      "path": "/mock-test-html",
+      "iconPath": "html"
+    },
+    {
+      "id": 2,
+      "language": "CSS",
+      "path": "/mock-test-css",
+      "iconPath": "css"
+    },
+    {
+      "id": 3,
+      "language": "JavaScript",
+      "path": "/mock-test-js",
+      "iconPath": "js"
+    },
+    {
+      "id": 4,
+      "language": "React.js",
+      "path": "/mock-test-reactjs",
+      "iconPath": "react"
+    },
+    {
+      "id": 5,
+      "language": "Python",
+      "path": "/mock-test-python",
+      "iconPath": "python"
+    },
+    {
+      "id": 6,
+      "language": "jQuery",
+      "path": "/mock-test-jquery",
+      "iconPath": "jquery"
+    },
+    {
+      "id": 7,
+      "language": "Node.js",
+      "path": "/mock-test-nodejs",
+      "iconPath": "nodejs"
+    },
+    {
+      "id": 8,
+      "language": "Express.js",
+      "path": "/mock-test-expressjs",
+      "iconPath": "expressjs"
+    },
+    {
+      "id": 9,
+      "language": "MongoDB",
+      "path": "/mock-test-mongodb",
+      "iconPath": "mongodb"
+    },
+    {
+      "id": 10,
+      "language": "MySQL",
+      "path": "/mock-test-mysql",
+      "iconPath": "mysql"
+    },
+    {
+      "id": 11,
+      "language": "Numpy",
+      "path": "/mock-test-numpy",
+      "iconPath": "numpy"
+    },
+    {
+      "id": 12,
+      "language": "Pandas",
+      "path": "/mock-test-pandas",
+      "iconPath": "pandas"
+    },
+    {
+      "id": 13,
+      "language": "Bootstrap",
+      "path": "/mock-test-bootstrap",
+      "iconPath": "bs"
+    }
+  ]
+}

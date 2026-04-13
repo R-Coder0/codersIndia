@@ -1,0 +1,262 @@
+[
+    {
+        "id": 1,
+        "question": "Which attribute of the <img> tag specifies the height of an image?",
+        "optionsCode": [],
+        "optionsText": [
+            "height",
+            "hgt",
+            "size",
+            "length"
+        ],
+        "answer": "height",
+        "description": "The 'height' attribute defines the height of an image element."
+    },
+    {
+        "id": 2,
+        "question": "What is the correct HTML element for the largest heading?",
+        "optionsCode": [],
+        "optionsText": [
+            "<h1>",
+            "<header>",
+            "<heading>",
+            "<head>"
+        ],
+        "answer": "<h1>",
+        "description": "<h1> is the largest and most important heading tag, representing the main heading."
+    },
+    {
+        "id": 3,
+        "question": "Which HTML tag is used to define a paragraph?",
+        "optionsCode": [],
+        "optionsText": [
+            "<p>",
+            "<par>",
+            "<section>",
+            "<div>"
+        ],
+        "answer": "<p>",
+        "description": "The <p> tag defines a paragraph in HTML."
+    },
+    {
+        "id": 4,
+        "question": "Which HTML attribute is used to uniquely identify an element?",
+        "optionsCode": [],
+        "optionsText": [
+            "id",
+            "class",
+            "unique",
+            "name"
+        ],
+        "answer": "id",
+        "description": "The 'id' attribute uniquely identifies an element in an HTML document."
+    },
+    {
+        "id": 5,
+        "question": "Which tag is used to define a table row in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<tr>",
+            "<td>",
+            "<table>",
+            "<row>"
+        ],
+        "answer": "<tr>",
+        "description": "The <tr> tag is used to define a row in a table."
+    },
+    {
+        "id": 6,
+        "question": "What is the purpose of the <head> element in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "It contains metadata and links to stylesheets.",
+            "It contains the main content of the document.",
+            "It displays on the browser window.",
+            "It represents the footer section."
+        ],
+        "answer": "It contains metadata and links to stylesheets.",
+        "description": "The <head> element includes metadata, links to stylesheets, and other resources."
+    },
+    {
+        "id": 7,
+        "question": "Which HTML tag is used to define a dropdown list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<select>",
+            "<dropdown>",
+            "<list>",
+            "<choice>"
+        ],
+        "answer": "<select>",
+        "description": "The <select> tag is used to create a dropdown list in HTML."
+    },
+    {
+        "id": 8,
+        "question": "Which HTML attribute specifies the text color inside an element?",
+        "optionsCode": [],
+        "optionsText": [
+            "style",
+            "color",
+            "font",
+            "bgcolor"
+        ],
+        "answer": "style",
+        "description": "The 'style' attribute is used with 'color' to specify text color inline."
+    },
+    {
+        "id": 9,
+        "question": "Which HTML tag is used to insert a line break?",
+        "optionsCode": [],
+        "optionsText": [
+            "<br>",
+            "<lb>",
+            "<newline>",
+            "<break>"
+        ],
+        "answer": "<br>",
+        "description": "The <br> tag is used for line breaks in HTML text."
+    },
+    {
+        "id": 10,
+        "question": "Which tag is used to define a hyperlink?",
+        "optionsCode": [],
+        "optionsText": [
+            "<a>",
+            "<link>",
+            "<hyperlink>",
+            "<url>"
+        ],
+        "answer": "<a>",
+        "description": "The <a> tag defines a hyperlink to link to other pages or resources."
+    },
+    {
+        "id": 11,
+        "question": "Which HTML element is used to define a footer for a document or section?",
+        "optionsCode": [],
+        "optionsText": [
+            "<footer>",
+            "<bottom>",
+            "<section>",
+            "<end>"
+        ],
+        "answer": "<footer>",
+        "description": "The <footer> element defines the footer section for a document or section."
+    },
+    {
+        "id": 12,
+        "question": "Which HTML attribute specifies an input field that should have autocomplete enabled?",
+        "optionsCode": [],
+        "optionsText": [
+            "autocomplete",
+            "suggest",
+            "auto",
+            "complete"
+        ],
+        "answer": "autocomplete",
+        "description": "The 'autocomplete' attribute allows input fields to suggest previously entered values."
+    },
+    {
+        "id": 13,
+        "question": "Which HTML element is used to specify an inline frame?",
+        "optionsCode": [],
+        "optionsText": [
+            "<iframe>",
+            "<frame>",
+            "<inline>",
+            "<embed>"
+        ],
+        "answer": "<iframe>",
+        "description": "The <iframe> element allows embedding another HTML page inside the current page."
+    },
+    {
+        "id": 14,
+        "question": "Which HTML tag is used to define emphasized text?",
+        "optionsCode": [],
+        "optionsText": [
+            "<em>",
+            "<strong>",
+            "<i>",
+            "<b>"
+        ],
+        "answer": "<em>",
+        "description": "The <em> tag is used to define emphasized text."
+    },
+    {
+        "id": 15,
+        "question": "What is the correct HTML element to use for the title of a webpage?",
+        "optionsCode": [],
+        "optionsText": [
+            "<title>",
+            "<head>",
+            "<header>",
+            "<meta>"
+        ],
+        "answer": "<title>",
+        "description": "The <title> tag is used to specify the title of the document, which appears in the browser title bar or tab."
+    },
+    {
+        "id": 16,
+        "question": "Which HTML tag is used to make text italicized?",
+        "optionsCode": [],
+        "optionsText": [
+            "<i>",
+            "<em>",
+            "<italics>",
+            "<italic>"
+        ],
+        "answer": "<i>",
+        "description": "The <i> tag is used to make text appear italicized."
+    },
+    {
+        "id": 17,
+        "question": "What does the <meta charset='UTF-8'> tag define?",
+        "optionsCode": [],
+        "optionsText": [
+            "Character encoding",
+            "Page title",
+            "Script source",
+            "Image size"
+        ],
+        "answer": "Character encoding",
+        "description": "The <meta charset='UTF-8'> tag defines the character encoding for the document."
+    },
+    {
+        "id": 18,
+        "question": "Which attribute in the <form> tag specifies where to send the form data?",
+        "optionsCode": [],
+        "optionsText": [
+            "action",
+            "target",
+            "method",
+            "send"
+        ],
+        "answer": "action",
+        "description": "The 'action' attribute specifies the URL where the form data should be sent upon submission."
+    },
+    {
+        "id": 19,
+        "question": "What does the <style> element define in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "CSS rules for styling",
+            "JavaScript functions",
+            "HTML structure",
+            "Form validation"
+        ],
+        "answer": "CSS rules for styling",
+        "description": "The <style> element allows you to add CSS rules directly within an HTML document."
+    },
+    {
+        "id": 20,
+        "question": "Which HTML element is used to play video files?",
+        "optionsCode": [],
+        "optionsText": [
+            "<video>",
+            "<media>",
+            "<play>",
+            "<movie>"
+        ],
+        "answer": "<video>",
+        "description": "The <video> element allows embedding and playing video files within an HTML document."
+    }
+]

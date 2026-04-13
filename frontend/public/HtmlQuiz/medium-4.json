@@ -1,0 +1,132 @@
+[
+    {
+        "id": 31,
+        "question": "Which HTML5 attribute specifies text for an image that is not displayed if the image fails to load?",
+        "optionsCode": [],
+        "optionsText": [
+            "alt",
+            "title",
+            "src",
+            "fallback"
+        ],
+        "answer": "alt",
+        "description": "The 'alt' attribute provides alternative text for an image when it cannot be displayed."
+    },
+    {
+        "id": 32,
+        "question": "What HTML5 tag is used to define a footer for a section or page?",
+        "optionsCode": [],
+        "optionsText": [
+            "<footer>",
+            "<bottom>",
+            "<section-footer>",
+            "<end>"
+        ],
+        "answer": "<footer>",
+        "description": "The <footer> tag defines a footer for a section or the entire HTML page."
+    },
+    {
+        "id": 33,
+        "question": "Which HTML5 element is used to indicate a variable or placeholder in text?",
+        "optionsCode": [],
+        "optionsText": [
+            "<var>",
+            "<placeholder>",
+            "<text>",
+            "<span>"
+        ],
+        "answer": "<var>",
+        "description": "The <var> element is used to denote variables, commonly in programming or mathematical expressions."
+    },
+    {
+        "id": 34,
+        "question": "Which HTML5 element is used to display code snippets with preserved whitespace?",
+        "optionsCode": [],
+        "optionsText": [
+            "<pre>",
+            "<code>",
+            "<plaintext>",
+            "<snippet>"
+        ],
+        "answer": "<pre>",
+        "description": "The <pre> tag preserves whitespace and displays text in a fixed-width font, ideal for code snippets."
+    },
+    {
+        "id": 35,
+        "question": "Which HTML attribute is used to specify inline CSS for an element?",
+        "optionsCode": [],
+        "optionsText": [
+            "style",
+            "css",
+            "format",
+            "design"
+        ],
+        "answer": "style",
+        "description": "The 'style' attribute applies inline CSS directly to an HTML element."
+    },
+    {
+        "id": 36,
+        "question": "What does the <section> element represent in HTML5?",
+        "optionsCode": [],
+        "optionsText": [
+            "A thematic grouping of content",
+            "A navigational link",
+            "A header section",
+            "A footer section"
+        ],
+        "answer": "A thematic grouping of content",
+        "description": "The <section> element is used for grouping related content with a thematic connection."
+    },
+    {
+        "id": 37,
+        "question": "Which HTML5 tag is used to display contact information for the author or owner of a page?",
+        "optionsCode": [],
+        "optionsText": [
+            "<address>",
+            "<contact>",
+            "<info>",
+            "<footer>"
+        ],
+        "answer": "<address>",
+        "description": "The <address> tag contains contact information, such as an email or physical address."
+    },
+    {
+        "id": 38,
+        "question": "Which HTML5 element is specifically used for text that should be stylistically different from normal text, such as a bold emphasis?",
+        "optionsCode": [],
+        "optionsText": [
+            "<strong>",
+            "<b>",
+            "<mark>",
+            "<highlight>"
+        ],
+        "answer": "<strong>",
+        "description": "The <strong> element indicates that text has strong importance, often displayed in bold."
+    },
+    {
+        "id": 39,
+        "question": "Which HTML attribute is used to identify a unique identifier for an HTML element?",
+        "optionsCode": [],
+        "optionsText": [
+            "id",
+            "class",
+            "name",
+            "key"
+        ],
+        "answer": "id",
+        "description": "The 'id' attribute assigns a unique identifier to an HTML element, useful for CSS and JavaScript targeting."
+    },
+    {
+        "id": 40,
+        "question": "What is the purpose of the HTML <meta> tag with the 'viewport' attribute?",
+        "optionsCode": [],
+        "optionsText": [
+            "Control page scaling and responsiveness on mobile devices",
+            "Define author information",
+            "Specify character encoding",
+            "Include keywords for search engines"
+        ],
+        "answer": "Control page scaling and responsiveness on mobile devices",
+        "description": "The <meta> tag with 'viewport' settings ensures a responsive design, especially on mobile."
+    }
+]

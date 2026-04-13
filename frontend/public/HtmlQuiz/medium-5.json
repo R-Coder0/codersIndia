@@ -1,0 +1,132 @@
+[
+    {
+        "id": 41,
+        "question": "Which HTML5 element is used to define self-contained content, such as a blog post or news article?",
+        "optionsCode": [],
+        "optionsText": [
+            "<article>",
+            "<section>",
+            "<aside>",
+            "<content>"
+        ],
+        "answer": "<article>",
+        "description": "The <article> element is used for self-contained content, typically standalone and shareable."
+    },
+    {
+        "id": 42,
+        "question": "Which HTML5 tag is used to add a description list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<dl>",
+            "<list>",
+            "<desc>",
+            "<ol>"
+        ],
+        "answer": "<dl>",
+        "description": "The <dl> tag is used to create a description list, which pairs terms and their descriptions."
+    },
+    {
+        "id": 43,
+        "question": "What does the HTML 'data-' attribute represent?",
+        "optionsCode": [],
+        "optionsText": [
+            "Custom data attribute",
+            "Specifies date and time",
+            "Defines a hyperlink",
+            "Custom CSS class"
+        ],
+        "answer": "Custom data attribute",
+        "description": "The 'data-' attribute stores custom data that can be used in JavaScript or CSS."
+    },
+    {
+        "id": 44,
+        "question": "Which HTML5 attribute would you use to make an input field read-only?",
+        "optionsCode": [],
+        "optionsText": [
+            "readonly",
+            "disabled",
+            "static",
+            "locked"
+        ],
+        "answer": "readonly",
+        "description": "The 'readonly' attribute makes an input field uneditable, while still allowing data submission."
+    },
+    {
+        "id": 45,
+        "question": "Which HTML5 element is used to group heading content that represents the main heading of a document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<header>",
+            "<head>",
+            "<hgroup>",
+            "<main>"
+        ],
+        "answer": "<hgroup>",
+        "description": "The <hgroup> element groups multiple heading tags to form a single composite heading."
+    },
+    {
+        "id": 46,
+        "question": "Which attribute on the <form> element specifies where to send form data when submitted?",
+        "optionsCode": [],
+        "optionsText": [
+            "action",
+            "target",
+            "method",
+            "submit"
+        ],
+        "answer": "action",
+        "description": "The 'action' attribute specifies the URL where the form data will be sent upon submission."
+    },
+    {
+        "id": 47,
+        "question": "What is the purpose of the 'pattern' attribute in an <input> tag?",
+        "optionsCode": [],
+        "optionsText": [
+            "To specify a regular expression for input validation",
+            "To set a default input format",
+            "To apply a style",
+            "To determine character limit"
+        ],
+        "answer": "To specify a regular expression for input validation",
+        "description": "The 'pattern' attribute enforces specific formats by using regular expressions for validation."
+    },
+    {
+        "id": 48,
+        "question": "Which HTML5 element is typically used to display navigation links on a webpage?",
+        "optionsCode": [],
+        "optionsText": [
+            "<nav>",
+            "<menu>",
+            "<link>",
+            "<ul>"
+        ],
+        "answer": "<nav>",
+        "description": "The <nav> element is used to define a section that contains navigation links."
+    },
+    {
+        "id": 49,
+        "question": "What is the use of the <base> tag in an HTML document?",
+        "optionsCode": [],
+        "optionsText": [
+            "Sets the base URL for all relative URLs",
+            "Links to external CSS files",
+            "Defines a primary HTML section",
+            "Sets the default text color"
+        ],
+        "answer": "Sets the base URL for all relative URLs",
+        "description": "The <base> tag specifies the base URL for all relative links in the document."
+    },
+    {
+        "id": 50,
+        "question": "Which HTML5 attribute specifies a text label for screen readers?",
+        "optionsCode": [],
+        "optionsText": [
+            "aria-label",
+            "alt",
+            "role",
+            "title"
+        ],
+        "answer": "aria-label",
+        "description": "The 'aria-label' attribute is used to provide an accessible name to an element for screen readers."
+    }
+]

@@ -1,0 +1,262 @@
+[
+    {
+        "id": 1,
+        "question": "Which HTML attribute specifies the URL of an image?",
+        "optionsCode": [],
+        "optionsText": [
+            "src",
+            "href",
+            "link",
+            "url"
+        ],
+        "answer": "src",
+        "description": "The 'src' attribute is used to specify the URL of an image in an <img> tag."
+    },
+    {
+        "id": 2,
+        "question": "Which tag is used to create a line break in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<br>",
+            "<lb>",
+            "<break>",
+            "<hr>"
+        ],
+        "answer": "<br>",
+        "description": "The <br> tag is used to create a line break in HTML documents."
+    },
+    {
+        "id": 3,
+        "question": "Which HTML element is used to create a checkbox in a form?",
+        "optionsCode": [],
+        "optionsText": [
+            "<input type='checkbox'>",
+            "<checkbox>",
+            "<check>",
+            "<box>"
+        ],
+        "answer": "<input type='checkbox'>",
+        "description": "The <input> tag with type='checkbox' is used to create a checkbox in HTML forms."
+    },
+    {
+        "id": 4,
+        "question": "Which tag defines the document title that appears in the browser tab?",
+        "optionsCode": [],
+        "optionsText": [
+            "<title>",
+            "<header>",
+            "<head>",
+            "<meta>"
+        ],
+        "answer": "<title>",
+        "description": "The <title> tag defines the document title that is displayed in the browser's title bar or tab."
+    },
+    {
+        "id": 5,
+        "question": "Which HTML attribute is used to define inline CSS?",
+        "optionsCode": [],
+        "optionsText": [
+            "style",
+            "css",
+            "class",
+            "inline"
+        ],
+        "answer": "style",
+        "description": "The 'style' attribute is used to apply inline CSS directly to an HTML element."
+    },
+    {
+        "id": 6,
+        "question": "Which HTML tag is used to create a numbered list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<ol>",
+            "<ul>",
+            "<list>",
+            "<numlist>"
+        ],
+        "answer": "<ol>",
+        "description": "The <ol> tag is used to create an ordered (numbered) list in HTML."
+    },
+    {
+        "id": 7,
+        "question": "Which tag is used to display text in bold?",
+        "optionsCode": [],
+        "optionsText": [
+            "<b>",
+            "<strong>",
+            "<em>",
+            "<bold>"
+        ],
+        "answer": "<b>",
+        "description": "The <b> tag is used to display text in bold without adding importance, while <strong> adds importance."
+    },
+    {
+        "id": 8,
+        "question": "What attribute is used to add a tooltip to an HTML element?",
+        "optionsCode": [],
+        "optionsText": [
+            "title",
+            "tooltip",
+            "alt",
+            "hover"
+        ],
+        "answer": "title",
+        "description": "The 'title' attribute is used to add a tooltip that appears when you hover over an element."
+    },
+    {
+        "id": 9,
+        "question": "Which HTML element is used to specify the main navigation links in a webpage?",
+        "optionsCode": [],
+        "optionsText": [
+            "<nav>",
+            "<menu>",
+            "<ul>",
+            "<header>"
+        ],
+        "answer": "<nav>",
+        "description": "The <nav> element is used to define a section for navigation links on a webpage."
+    },
+    {
+        "id": 10,
+        "question": "Which attribute is used to specify the width of an <img> element?",
+        "optionsCode": [],
+        "optionsText": [
+            "width",
+            "size",
+            "length",
+            "dimension"
+        ],
+        "answer": "width",
+        "description": "The 'width' attribute is used to specify the width of an image element."
+    },
+    {
+        "id": 11,
+        "question": "Which HTML attribute is used to specify an input field that must be filled out before submitting?",
+        "optionsCode": [],
+        "optionsText": [
+            "required",
+            "mandatory",
+            "needed",
+            "validate"
+        ],
+        "answer": "required",
+        "description": "The 'required' attribute makes an input field mandatory before form submission."
+    },
+    {
+        "id": 12,
+        "question": "Which HTML element is used to define a division or section in a document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<div>",
+            "<section>",
+            "<part>",
+            "<divisor>"
+        ],
+        "answer": "<div>",
+        "description": "The <div> element is used to create a division or section in an HTML document."
+    },
+    {
+        "id": 13,
+        "question": "Which HTML tag is used to create a multiline text input?",
+        "optionsCode": [],
+        "optionsText": [
+            "<textarea>",
+            "<input>",
+            "<textbox>",
+            "<multiline>"
+        ],
+        "answer": "<textarea>",
+        "description": "The <textarea> tag is used for multiline text input in HTML forms."
+    },
+    {
+        "id": 14,
+        "question": "Which HTML element represents emphasized text?",
+        "optionsCode": [],
+        "optionsText": [
+            "<em>",
+            "<i>",
+            "<strong>",
+            "<highlight>"
+        ],
+        "answer": "<em>",
+        "description": "The <em> element is used to represent emphasized text in HTML."
+    },
+    {
+        "id": 15,
+        "question": "Which attribute is used with the <a> tag to open a link in a new tab?",
+        "optionsCode": [],
+        "optionsText": [
+            "target='_blank'",
+            "newtab='yes'",
+            "window='new'",
+            "open='_blank'"
+        ],
+        "answer": "target='_blank'",
+        "description": "The 'target' attribute with '_blank' opens a link in a new tab when clicked."
+    },
+    {
+        "id": 16,
+        "question": "Which HTML tag is used to add a horizontal line across the page?",
+        "optionsCode": [],
+        "optionsText": [
+            "<hr>",
+            "<line>",
+            "<br>",
+            "<divider>"
+        ],
+        "answer": "<hr>",
+        "description": "The <hr> tag is used to create a horizontal line across the page in HTML."
+    },
+    {
+        "id": 17,
+        "question": "Which HTML attribute is used to specify alternative text for an image?",
+        "optionsCode": [],
+        "optionsText": [
+            "alt",
+            "text",
+            "title",
+            "src"
+        ],
+        "answer": "alt",
+        "description": "The 'alt' attribute provides alternative text for an image, used for accessibility and when images don't load."
+    },
+    {
+        "id": 18,
+        "question": "Which HTML element represents the main content of a document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<main>",
+            "<section>",
+            "<div>",
+            "<body>"
+        ],
+        "answer": "<main>",
+        "description": "The <main> element represents the main content of the <body> of a document."
+    },
+    {
+        "id": 19,
+        "question": "Which HTML tag is used to create a clickable button?",
+        "optionsCode": [],
+        "optionsText": [
+            "<button>",
+            "<click>",
+            "<submit>",
+            "<input type='button'>"
+        ],
+        "answer": "<button>",
+        "description": "The <button> tag is used to create a clickable button in HTML."
+    },
+    {
+        "id": 20,
+        "question": "Which HTML element is used to define an unordered list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<ul>",
+            "<ol>",
+            "<list>",
+            "<unordered>"
+        ],
+        "answer": "<ul>",
+        "description": "The <ul> tag is used to create an unordered (bulleted) list in HTML."
+    }
+]

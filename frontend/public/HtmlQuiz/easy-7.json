@@ -1,0 +1,262 @@
+[
+    {
+        "id": 1,
+        "question": "Which HTML element is used to define a list item in an ordered or unordered list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<item>",
+            "<li>",
+            "<ul>",
+            "<ol>"
+        ],
+        "answer": "<li>",
+        "description": "The <li> element defines a list item within an ordered (<ol>) or unordered (<ul>) list."
+    },
+    {
+        "id": 2,
+        "question": "Which HTML element is used to define an italicized text?",
+        "optionsCode": [],
+        "optionsText": [
+            "<i>",
+            "<italic>",
+            "<em>",
+            "<italics>"
+        ],
+        "answer": "<i>",
+        "description": "The <i> element is used to display italicized text in HTML."
+    },
+    {
+        "id": 3,
+        "question": "Which HTML element is used to add a comment?",
+        "optionsCode": [],
+        "optionsText": [
+            "<!-- -->",
+            "// comment",
+            "<comment>",
+            "<!-- comment -->"
+        ],
+        "answer": "<!-- -->",
+        "description": "HTML comments start with <!-- and end with -->. These are not displayed in the browser."
+    },
+    {
+        "id": 4,
+        "question": "Which HTML attribute is used to specify a unique identifier for an element?",
+        "optionsCode": [],
+        "optionsText": [
+            "id",
+            "class",
+            "name",
+            "style"
+        ],
+        "answer": "id",
+        "description": "The 'id' attribute uniquely identifies an element on the HTML page."
+    },
+    {
+        "id": 5,
+        "question": "Which HTML tag is used to display preformatted text?",
+        "optionsCode": [],
+        "optionsText": [
+            "<pre>",
+            "<code>",
+            "<text>",
+            "<formatted>"
+        ],
+        "answer": "<pre>",
+        "description": "The <pre> tag is used to display preformatted text, preserving spaces and line breaks."
+    },
+    {
+        "id": 6,
+        "question": "Which HTML tag is used to embed an image in a webpage?",
+        "optionsCode": [],
+        "optionsText": [
+            "<img>",
+            "<image>",
+            "<pic>",
+            "<src>"
+        ],
+        "answer": "<img>",
+        "description": "The <img> tag is used to embed an image in an HTML document."
+    },
+    {
+        "id": 7,
+        "question": "What does the 'alt' attribute provide for an image?",
+        "optionsCode": [],
+        "optionsText": [
+            "Alternate text if the image fails to load",
+            "Image title",
+            "URL of the image",
+            "Width of the image"
+        ],
+        "answer": "Alternate text if the image fails to load",
+        "description": "The 'alt' attribute provides alternate text that describes the image, useful for accessibility and if the image fails to load."
+    },
+    {
+        "id": 8,
+        "question": "Which HTML tag is used to display inline code?",
+        "optionsCode": [],
+        "optionsText": [
+            "<code>",
+            "<pre>",
+            "<kbd>",
+            "<script>"
+        ],
+        "answer": "<code>",
+        "description": "The <code> tag is used to define a section of code in an HTML document."
+    },
+    {
+        "id": 9,
+        "question": "Which attribute specifies the language of the HTML document?",
+        "optionsCode": [],
+        "optionsText": [
+            "lang",
+            "charset",
+            "type",
+            "locale"
+        ],
+        "answer": "lang",
+        "description": "The 'lang' attribute specifies the language of the HTML document."
+    },
+    {
+        "id": 10,
+        "question": "Which HTML element is used to group footer content in a document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<footer>",
+            "<section>",
+            "<foot>",
+            "<end>"
+        ],
+        "answer": "<footer>",
+        "description": "The <footer> element is used to define footer content in a document or section."
+    },
+    {
+        "id": 11,
+        "question": "Which HTML attribute is used to open a link in a new tab?",
+        "optionsCode": [],
+        "optionsText": [
+            "target='_blank'",
+            "newtab='true'",
+            "href='new'",
+            "open='new'"
+        ],
+        "answer": "target='_blank'",
+        "description": "The 'target' attribute with the value '_blank' is used to open a link in a new tab."
+    },
+    {
+        "id": 12,
+        "question": "Which tag is used to add a background color to a table cell?",
+        "optionsCode": [],
+        "optionsText": [
+            "<td style='background-color:;'>",
+            "<bg>",
+            "<cell>",
+            "<background>"
+        ],
+        "answer": "<td style='background-color:;'>",
+        "description": "The <td> tag is used with inline CSS (style attribute) to add a background color to a table cell."
+    },
+    {
+        "id": 13,
+        "question": "Which tag is used to define the document type in HTML5?",
+        "optionsCode": [],
+        "optionsText": [
+            "<!DOCTYPE html>",
+            "<DOCTYPE html5>",
+            "<doctype html>",
+            "<html5>"
+        ],
+        "answer": "<!DOCTYPE html>",
+        "description": "The <!DOCTYPE html> declaration is used to define the document type in HTML5."
+    },
+    {
+        "id": 14,
+        "question": "Which HTML tag is used to create a hyperlink?",
+        "optionsCode": [],
+        "optionsText": [
+            "<a>",
+            "<link>",
+            "<url>",
+            "<hyperlink>"
+        ],
+        "answer": "<a>",
+        "description": "The <a> tag is used to create hyperlinks in HTML."
+    },
+    {
+        "id": 15,
+        "question": "Which tag is used to create a table header in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<th>",
+            "<tr>",
+            "<header>",
+            "<td>"
+        ],
+        "answer": "<th>",
+        "description": "The <th> tag defines a header cell in an HTML table."
+    },
+    {
+        "id": 16,
+        "question": "Which HTML element is used to embed a YouTube video?",
+        "optionsCode": [],
+        "optionsText": [
+            "<iframe>",
+            "<video>",
+            "<embed>",
+            "<media>"
+        ],
+        "answer": "<iframe>",
+        "description": "The <iframe> tag is commonly used to embed YouTube videos in HTML documents."
+    },
+    {
+        "id": 17,
+        "question": "Which tag is used to create a drop-down list in a form?",
+        "optionsCode": [],
+        "optionsText": [
+            "<select>",
+            "<dropdown>",
+            "<list>",
+            "<option>"
+        ],
+        "answer": "<select>",
+        "description": "The <select> tag is used to create a drop-down list in HTML forms."
+    },
+    {
+        "id": 18,
+        "question": "Which tag is used to specify the visible heading for a table?",
+        "optionsCode": [],
+        "optionsText": [
+            "<caption>",
+            "<table-heading>",
+            "<thead>",
+            "<title>"
+        ],
+        "answer": "<caption>",
+        "description": "The <caption> tag defines a visible heading for a table in HTML."
+    },
+    {
+        "id": 19,
+        "question": "Which tag is used to create an ordered list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<ol>",
+            "<ul>",
+            "<li>",
+            "<list>"
+        ],
+        "answer": "<ol>",
+        "description": "The <ol> tag is used to create an ordered (numbered) list."
+    },
+    {
+        "id": 20,
+        "question": "Which tag is used to emphasize text?",
+        "optionsCode": [],
+        "optionsText": [
+            "<em>",
+            "<strong>",
+            "<b>",
+            "<i>"
+        ],
+        "answer": "<em>",
+        "description": "The <em> tag is used to emphasize text, often displayed in italic by browsers."
+    }
+]

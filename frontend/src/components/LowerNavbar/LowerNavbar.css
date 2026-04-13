@@ -1,0 +1,23 @@
+#lower-navbar{
+    display: flex;
+    background-color:black;
+    color: white;
+    position: fixed;
+    width: 100%;
+    left: 0;
+ 
+    z-index: 10;
+    >.lower-nav-item{
+        font-weight: 400;
+        font-size: 0.9rem;
+        padding: 0.3rem 1rem;
+        /* padding: 1rem; */
+        transition: all 0.5s;
+        cursor: pointer;
+        width: max-content;
+        
+    }
+    >.lower-nav-item:hover{
+        background-color:var(--main-color) ;
+    }
+}

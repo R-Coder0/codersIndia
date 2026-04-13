@@ -1,0 +1,262 @@
+[
+    {
+        "id": 1,
+        "question": "What HTML element is used for displaying a horizontal rule or line?",
+        "optionsCode": [],
+        "optionsText": [
+            "<hr>",
+            "<line>",
+            "<break>",
+            "<separator>"
+        ],
+        "answer": "<hr>",
+        "description": "The <hr> tag creates a horizontal line, typically used to separate content."
+    },
+    {
+        "id": 2,
+        "question": "Which attribute is used in an <a> tag to open a link in a new tab?",
+        "optionsCode": [],
+        "optionsText": [
+            "target='_blank'",
+            "newtab='true'",
+            "tab='_new'",
+            "open='_newtab'"
+        ],
+        "answer": "target='_blank'",
+        "description": "The target='_blank' attribute in an <a> tag opens the link in a new tab."
+    },
+    {
+        "id": 3,
+        "question": "Which HTML attribute is used to specify an image URL for an <img> tag?",
+        "optionsCode": [],
+        "optionsText": [
+            "src",
+            "url",
+            "href",
+            "link"
+        ],
+        "answer": "src",
+        "description": "The 'src' attribute specifies the source URL of the image in an <img> tag."
+    },
+    {
+        "id": 4,
+        "question": "Which tag is used to create a checkbox input in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<input type='checkbox'>",
+            "<checkbox>",
+            "<input type='box'>",
+            "<input type='check'>"
+        ],
+        "answer": "<input type='checkbox'>",
+        "description": "The <input type='checkbox'> tag is used to create a checkbox."
+    },
+    {
+        "id": 5,
+        "question": "What HTML element is used to group radio button options?",
+        "optionsCode": [],
+        "optionsText": [
+            "<input type='radio'> with same 'name' attribute",
+            "<input type='radio'> with different 'name' attribute",
+            "<radio-group>",
+            "<group>"
+        ],
+        "answer": "<input type='radio'> with same 'name' attribute",
+        "description": "Using the same 'name' attribute on <input type='radio'> elements groups them together."
+    },
+    {
+        "id": 6,
+        "question": "Which attribute of an HTML form element specifies the HTTP method to use when sending form data?",
+        "optionsCode": [],
+        "optionsText": [
+            "method",
+            "action",
+            "send",
+            "formmethod"
+        ],
+        "answer": "method",
+        "description": "The 'method' attribute determines whether to send data via 'GET' or 'POST'."
+    },
+    {
+        "id": 7,
+        "question": "What HTML element is used to display a definition in a dictionary-style format?",
+        "optionsCode": [],
+        "optionsText": [
+            "<dl>",
+            "<def>",
+            "<dt>",
+            "<dd>"
+        ],
+        "answer": "<dl>",
+        "description": "The <dl> element is used to create a definition list, often used for terms and definitions."
+    },
+    {
+        "id": 8,
+        "question": "Which HTML tag is used to specify a section that is quoted from another source?",
+        "optionsCode": [],
+        "optionsText": [
+            "<blockquote>",
+            "<quote>",
+            "<section>",
+            "<cite>"
+        ],
+        "answer": "<blockquote>",
+        "description": "The <blockquote> tag is used to indicate that the text is quoted from another source."
+    },
+    {
+        "id": 9,
+        "question": "Which HTML tag is used to specify a form input for entering dates?",
+        "optionsCode": [],
+        "optionsText": [
+            "<input type='date'>",
+            "<input type='datetime'>",
+            "<input type='time'>",
+            "<input type='day'>"
+        ],
+        "answer": "<input type='date'>",
+        "description": "<input type='date'> creates a date picker in supported browsers."
+    },
+    {
+        "id": 10,
+        "question": "Which HTML element is used to create a multi-line text input field?",
+        "optionsCode": [],
+        "optionsText": [
+            "<textarea>",
+            "<input type='text'>",
+            "<input type='multiline'>",
+            "<input type='textarea'>"
+        ],
+        "answer": "<textarea>",
+        "description": "The <textarea> tag allows for multiple lines of text input."
+    },
+    {
+        "id": 11,
+        "question": "What attribute would you use to disable an input element?",
+        "optionsCode": [],
+        "optionsText": [
+            "disabled",
+            "disable",
+            "readonly",
+            "inactive"
+        ],
+        "answer": "disabled",
+        "description": "The 'disabled' attribute prevents an input element from being interactive."
+    },
+    {
+        "id": 12,
+        "question": "What HTML element represents a clickable button?",
+        "optionsCode": [],
+        "optionsText": [
+            "<button>",
+            "<click>",
+            "<submit>",
+            "<input type='button'>"
+        ],
+        "answer": "<button>",
+        "description": "The <button> element represents a clickable button in HTML."
+    },
+    {
+        "id": 13,
+        "question": "Which tag is used to define the body section of an HTML document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<body>",
+            "<content>",
+            "<main>",
+            "<section>"
+        ],
+        "answer": "<body>",
+        "description": "The <body> tag defines the main content section of an HTML document."
+    },
+    {
+        "id": 14,
+        "question": "Which HTML attribute specifies that an input field must be filled out before submitting the form?",
+        "optionsCode": [],
+        "optionsText": [
+            "required",
+            "mandatory",
+            "validate",
+            "important"
+        ],
+        "answer": "required",
+        "description": "The 'required' attribute makes an input field mandatory before form submission."
+    },
+    {
+        "id": 15,
+        "question": "Which HTML element is used to include external JavaScript files?",
+        "optionsCode": [],
+        "optionsText": [
+            "<script src=''>",
+            "<javascript>",
+            "<js>",
+            "<source>"
+        ],
+        "answer": "<script src=''>",
+        "description": "The <script src=''> tag allows linking to external JavaScript files."
+    },
+    {
+        "id": 16,
+        "question": "What does the <b> element represent in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "Bold text",
+            "Italic text",
+            "Underline text",
+            "Highlighted text"
+        ],
+        "answer": "Bold text",
+        "description": "The <b> element is used to make text appear bold."
+    },
+    {
+        "id": 17,
+        "question": "Which HTML element is used to define a caption for a table?",
+        "optionsCode": [],
+        "optionsText": [
+            "<caption>",
+            "<header>",
+            "<legend>",
+            "<title>"
+        ],
+        "answer": "<caption>",
+        "description": "The <caption> element provides a title or description for a table."
+    },
+    {
+        "id": 18,
+        "question": "Which HTML element is used to embed an image?",
+        "optionsCode": [],
+        "optionsText": [
+            "<img>",
+            "<image>",
+            "<pic>",
+            "<src>"
+        ],
+        "answer": "<img>",
+        "description": "The <img> tag is used to insert an image into an HTML page."
+    },
+    {
+        "id": 19,
+        "question": "Which HTML element specifies text that is no longer relevant or accurate?",
+        "optionsCode": [],
+        "optionsText": [
+            "<del>",
+            "<obsolete>",
+            "<strike>",
+            "<old>"
+        ],
+        "answer": "<del>",
+        "description": "The <del> element is used to indicate deleted or outdated text."
+    },
+    {
+        "id": 20,
+        "question": "Which HTML tag is used to create a numbered list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<ol>",
+            "<ul>",
+            "<li>",
+            "<dl>"
+        ],
+        "answer": "<ol>",
+        "description": "The <ol> tag is used to create an ordered, numbered list."
+    }
+]

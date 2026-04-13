@@ -1,0 +1,65 @@
+.left-side{
+  /* position: fixed; */
+
+}
+
+.vertical-nav{
+    display: flex;
+    flex-direction: column;
+    /* border: 1px solid red; */
+    position: fixed;
+    
+    
+    >.nav-button{
+        color: white;
+        background-color: var(--main-color);
+        margin: 0.5rem ;
+        padding: 0.3rem 1rem;
+        border-radius: 5px;
+    }
+}
+.container{
+    display: flex;
+    padding-top: 30px;
+    /* border: 10px solid pink; */
+    height: max-content;
+    
+    overflow: inherit;
+    
+}
+
+.right-side{
+    /* border: 10px solid green; */
+    width: 100%;
+    height: max-content;
+    /* height: 90vh; */
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+/****************mock test entry page********************/
+.test-entry-page{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* border: 1px solid red; */
+    gap: 2rem;
+
+  >input{
+    height: 2rem;
+    padding: 0 1rem;
+    border: 1px solid gray;
+  }
+  >.start-button{
+    background-color: var(--main-color);
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+  }
+  >.main-heading{
+    color: black;
+  }
+ }

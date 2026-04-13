@@ -1,0 +1,246 @@
+[
+  {
+    "mainHeading": "PYTHON PIP",
+    "subHeadings": [
+      {
+        "id": 1,
+        "subHeading": "What is Python Pip?",
+        "subHeadingParagraph": "PIP, which stands for \"Pip Installs Packages,\" is a tool that lets you install and manage Python libraries or packages. These packages are collections of code that can save you time because they include functionality someone else has already coded.",
+        "note": "For example, instead of coding everything from scratch, you can use a package for tasks like making HTTP requests, analyzing data, or creating web apps.",
+        "codeExample": "",
+        "tableData": [],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  },
+  {
+    "mainHeading": "",
+    "subHeadings": [
+      {
+        "id": 2,
+        "subHeading": "Why is PIP Important?",
+        "subHeadingParagraph": "Using PIP, you can quickly add new features to your Python projects. Instead of writing hundreds of lines of code, you can install a package that handles it for you. It’s a fast and standardized way to get tools to build and expand your projects.",
+        "note": "",
+        "codeExample": "",
+        "tableData":[],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  },
+  {
+    "mainHeading": "",
+    "subHeadings": [
+      {
+        "id": 3,
+        "subHeading": "Installing Packages with PIP",
+        "subHeadingParagraph": "To install any package, use:",
+        "note": "",
+        "codeExample": "pip install package-name",
+        "tableData":[],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  },
+  {
+    "mainHeading": "",
+    "subHeadings": [
+      {
+        "id": 4,
+        "subHeading": "",
+        "subHeadingParagraph": "For instance, if you want to work with HTTP requests, you could install the \"requests\" package:",
+        "note": "",
+        "codeExample": "pip install requests",
+        "tableData":[],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  },
+  {
+    "mainHeading": "",
+    "subHeadings": [
+      {
+        "id": 5,
+        "subHeading": "",
+        "subHeadingParagraph": "To see which packages you have installed and their versions, use:",
+        "note": "",
+        "codeExample": "pip list\n#This command gives a list of all installed packages, which is helpful if you’re unsure about the version you’re working with.",
+        "tableData":[],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  },
+  {
+    "mainHeading": "",
+    "subHeadings": [
+      {
+        "id": 6,
+        "subHeading": "",
+        "subHeadingParagraph": "Sometimes, you might want to update a package to get the latest features or fixes:",
+        "note": "",
+        "codeExample": "pip install --upgrade package-name\n#for example:\npip install --upgrade requests",
+        "tableData":[],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  },
+  {
+    "mainHeading": "",
+    "subHeadings": [
+      {
+        "id": 7,
+        "subHeading": "",
+        "subHeadingParagraph": "If you no longer need a package, you can remove it:",
+        "note": "",
+        "codeExample": "pip uninstall package-name\n#for example:\npip uninstall requests",
+        "tableData":[],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  },
+  {
+    "mainHeading": "",
+    "subHeadings": [
+      {
+        "id": 8,
+        "subHeading": "Managing Project Dependencies with a Requirements File",
+        "subHeadingParagraph": "When working on larger projects, you might have multiple packages installed. To keep track of all your project dependencies, you can create a requirements file:",
+        "note": "",
+        "codeExample": "",
+        "tableData":[],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  },
+  {
+    "mainHeading": "",
+    "subHeadings": [
+      {
+        "id": 9,
+        "subHeading": "",
+        "subHeadingParagraph": "1.Generating a Requirements File",
+        "note": "",
+        "codeExample": "pip freeze > requirements.txt\n#This command saves the list of packages in a file called requirements.txt.",
+        "tableData":[],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  },
+  {
+    "mainHeading": "",
+    "subHeadings": [
+      {
+        "id": 10,
+        "subHeading": "",
+        "subHeadingParagraph": "2.Installing from a Requirements File",
+        "note": "",
+        "codeExample": "#When you or someone else wants to set up the project on a different computer, run:\npip install -r requirements.txt\n#This installs all packages in requirements.txt, making it easy to replicate the project’s environment.",
+        "tableData":[],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  },
+  {
+    "mainHeading": "",
+    "subHeadings": [
+      {
+        "id": 11,
+        "subHeading": "Working in Virtual Environments",
+        "subHeadingParagraph": "A virtual environment is an isolated workspace for your project where packages and dependencies are kept separate from other projects. This prevents package conflicts across different projects.",
+        "note": "",
+        "codeExample": "",
+        "tableData":[],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  }
+  ,
+  {
+    "mainHeading": "",
+    "subHeadings": [
+      {
+        "id": 12,
+        "subHeading": "",
+        "subHeadingParagraph": "1.Creating a Virtual Environment",
+        "note": "",
+        "codeExample": "python -m venv myenv\n#This creates a folder named myenv with the isolated environment.",
+        "tableData":[],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  }
+  ,
+  {
+    "mainHeading": "",
+    "subHeadings": [
+      {
+        "id": 13,
+        "subHeading": "",
+        "subHeadingParagraph": "2.Activating the Virtual Environment",
+        "note": "",
+        "codeExample": "#On Windows\nmyenv/Scripts/activate\n\nOn Mac/Linus:\nsource myenv/bin/activate",
+        "tableData":[],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  }
+  ,
+  {
+    "mainHeading": "",
+    "subHeadings": [
+      {
+        "id": 14,
+        "subHeading": "",
+        "subHeadingParagraph": "3.Deactivating the Virtual Environment Simply type deactivate to exit the virtual environment when done.",
+        "note": "",
+        "codeExample": "",
+        "tableData":[],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  }
+  ,
+  {
+    "mainHeading": "",
+    "subHeadings": [
+      {
+        "id": 15,
+        "subHeading": "Useful PIP Commands Recap",
+        "subHeadingParagraph": "",
+        "note": "",
+        "codeExample": "#Install a Package:\npip install package-name\n#Uninstall a Package:\npip uninstall package-name\n#List Installed Packages:\npip list\n#Upgrade a Package:\npip install --upgrade package-name\n#Show Package Info:\npip show package-name",
+        "tableData":[],
+        "diagramLink": "",
+        "videoLink": "",
+        "list": []
+      }
+    ]
+  }
+]

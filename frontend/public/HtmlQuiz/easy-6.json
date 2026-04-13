@@ -1,0 +1,262 @@
+[
+    {
+        "id": 1,
+        "question": "Which HTML tag is used to create a drop-down list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<select>",
+            "<dropdown>",
+            "<list>",
+            "<option>"
+        ],
+        "answer": "<select>",
+        "description": "The <select> tag is used to create a drop-down list in HTML forms."
+    },
+    {
+        "id": 2,
+        "question": "What does the <title> tag define in an HTML document?",
+        "optionsCode": [],
+        "optionsText": [
+            "The title of the document",
+            "The header of the page",
+            "The main content",
+            "The footer of the page"
+        ],
+        "answer": "The title of the document",
+        "description": "The <title> tag defines the title of the document, which is shown in the browser's title bar or tab."
+    },
+    {
+        "id": 3,
+        "question": "Which tag is used to create a paragraph in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<p>",
+            "<paragraph>",
+            "<text>",
+            "<para>"
+        ],
+        "answer": "<p>",
+        "description": "The <p> tag is used to define a paragraph in an HTML document."
+    },
+    {
+        "id": 4,
+        "question": "Which tag is used to create a bulleted list in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<ul>",
+            "<ol>",
+            "<list>",
+            "<bullet>"
+        ],
+        "answer": "<ul>",
+        "description": "The <ul> tag defines an unordered (bulleted) list."
+    },
+    {
+        "id": 5,
+        "question": "What is the purpose of the <form> tag in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "To create interactive forms",
+            "To structure the document",
+            "To style the document",
+            "To define metadata"
+        ],
+        "answer": "To create interactive forms",
+        "description": "The <form> tag is used to create an HTML form for user input."
+    },
+    {
+        "id": 6,
+        "question": "Which tag is used to define a line break in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<break>",
+            "<br>",
+            "<linebreak>",
+            "<newline>"
+        ],
+        "answer": "<br>",
+        "description": "The <br> tag is used to insert a single line break in HTML."
+    },
+    {
+        "id": 7,
+        "question": "Which HTML attribute specifies the character set for an HTML document?",
+        "optionsCode": [],
+        "optionsText": [
+            "charset",
+            "encoding",
+            "lang",
+            "type"
+        ],
+        "answer": "charset",
+        "description": "The 'charset' attribute specifies the character encoding for the HTML document."
+    },
+    {
+        "id": 8,
+        "question": "What does the <meta> tag do in an HTML document?",
+        "optionsCode": [],
+        "optionsText": [
+            "Provides metadata about the HTML document",
+            "Defines a hyperlink",
+            "Creates an image",
+            "Inserts a script"
+        ],
+        "answer": "Provides metadata about the HTML document",
+        "description": "The <meta> tag provides metadata such as description, keywords, and author for the HTML document."
+    },
+    {
+        "id": 9,
+        "question": "Which tag is used to define a clickable button in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<button>",
+            "<click>",
+            "<input type='button'>",
+            "<btn>"
+        ],
+        "answer": "<button>",
+        "description": "The <button> tag is used to create a clickable button in HTML."
+    },
+    {
+        "id": 10,
+        "question": "Which HTML tag defines a section in a document?",
+        "optionsCode": [],
+        "optionsText": [
+            "<section>",
+            "<div>",
+            "<article>",
+            "<part>"
+        ],
+        "answer": "<section>",
+        "description": "The <section> tag defines a section in a document, typically with a heading."
+    },
+    {
+        "id": 11,
+        "question": "What is the purpose of the <script> tag in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "To embed JavaScript code",
+            "To style the document",
+            "To define a hyperlink",
+            "To add images"
+        ],
+        "answer": "To embed JavaScript code",
+        "description": "The <script> tag is used to embed JavaScript code within an HTML document."
+    },
+    {
+        "id": 12,
+        "question": "Which tag is used to define an audio file in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<audio>",
+            "<sound>",
+            "<music>",
+            "<media>"
+        ],
+        "answer": "<audio>",
+        "description": "The <audio> tag is used to define sound content in an HTML document."
+    },
+    {
+        "id": 13,
+        "question": "Which tag is used to define a video file in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "<video>",
+            "<movie>",
+            "<film>",
+            "<media>"
+        ],
+        "answer": "<video>",
+        "description": "The <video> tag is used to embed video content in an HTML document."
+    },
+    {
+        "id": 14,
+        "question": "Which HTML tag defines a definition list?",
+        "optionsCode": [],
+        "optionsText": [
+            "<dl>",
+            "<list>",
+            "<definition>",
+            "<terms>"
+        ],
+        "answer": "<dl>",
+        "description": "The <dl> tag is used to define a definition list in HTML."
+    },
+    {
+        "id": 15,
+        "question": "What is the purpose of the <iframe> tag in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "To embed another document within the current document",
+            "To create a form",
+            "To add images",
+            "To style the document"
+        ],
+        "answer": "To embed another document within the current document",
+        "description": "The <iframe> tag is used to embed another HTML page within the current document."
+    },
+    {
+        "id": 16,
+        "question": "Which tag is used to define a container for multiple elements?",
+        "optionsCode": [],
+        "optionsText": [
+            "<div>",
+            "<container>",
+            "<span>",
+            "<section>"
+        ],
+        "answer": "<div>",
+        "description": "The <div> tag is a block-level container that is used to group elements together."
+    },
+    {
+        "id": 17,
+        "question": "Which attribute specifies the size of an image in HTML?",
+        "optionsCode": [],
+        "optionsText": [
+            "size",
+            "height",
+            "width",
+            "dimension"
+        ],
+        "answer": "width",
+        "description": "The 'width' attribute specifies the width of the image in HTML."
+    },
+    {
+        "id": 18,
+        "question": "What is the correct HTML element for inserting a line break?",
+        "optionsCode": [],
+        "optionsText": [
+            "<br>",
+            "<break>",
+            "<newline>",
+            "<lb>"
+        ],
+        "answer": "<br>",
+        "description": "The <br> element inserts a line break in the text."
+    },
+    {
+        "id": 19,
+        "question": "Which tag is used to display the most important heading?",
+        "optionsCode": [],
+        "optionsText": [
+            "<h1>",
+            "<heading>",
+            "<h6>",
+            "<title>"
+        ],
+        "answer": "<h1>",
+        "description": "The <h1> tag defines the most important heading in an HTML document."
+    },
+    {
+        "id": 20,
+        "question": "Which tag is used to define a clickable hyperlink?",
+        "optionsCode": [],
+        "optionsText": [
+            "<link>",
+            "<a>",
+            "<href>",
+            "<url>"
+        ],
+        "answer": "<a>",
+        "description": "The <a> tag is used to define a hyperlink that links to another document."
+    }
+]

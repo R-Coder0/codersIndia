@@ -1,0 +1,49 @@
+.megamenu{
+    /* border: 5px solid black; */
+    width: 100vw;
+    background-color: white;
+    position: fixed;
+    left: 0;
+    z-index: 1;
+    padding: 1rem;
+    text-align: left;
+    /* margin-top: -20px; */
+    box-shadow: 0 50px  50px 10px rgba(128, 128, 128, 0.473);
+    >h1{
+        font-size: 1.2rem;
+        font-weight: 700;
+    }
+
+    >.options{
+        padding-block: 1rem;
+        gap: 1rem;
+        >.option{
+            width: 200px;
+            /* border: 1px solid gray; */
+            border-radius: 5px;
+            padding-left: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            transition: all 0.5s;
+            cursor: pointer;
+            /* box-shadow: 0 0 5px 5px rgba(128, 128, 128, 0.409); */
+            /* border-inline: 2px solid gray; */
+            >img{
+                height: 40px;
+                transition: all 0.5s;
+            }
+
+        }
+        >.option:hover{
+            /* box-shadow: 0px 15px 10px -15px #111; */
+            /* box-shadow: 0 0 5px 5px rgba(128, 128, 128, 0.409); */
+            transition: background-color 0.3s ease-in-out;
+            font-weight: 600;
+            >img{
+                transform: scale(1.5);
+                box-shadow: 0px 25px 10px -15px #111;
+            }
+        }
+    }
+}
